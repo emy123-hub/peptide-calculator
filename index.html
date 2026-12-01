@@ -9,6 +9,28 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    .quick-answers-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.9rem;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    @media (min-width: 768px) {
+      .quick-answers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    .quick-answers-grid .how-step-card {
+      min-width: 0;
+    }
+    .quick-answers-grid a {
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+  </style>
 </head>
 <body>
   <!-- Header / Nav -->
@@ -533,6 +555,80 @@
         </p>
       </section>
 
+      <!-- Quick Reference: How Many mcg in One Unit? -->
+      <section class="card content-section" id="quick-reference" aria-labelledby="quick-reference-title">
+        <div class="section-header">
+          <div class="step-indicator">Quick Reference</div>
+          <h2 id="quick-reference-title" class="section-title">Quick Reference: How Many mcg in One Unit?</h2>
+          <p class="section-desc">
+            The micrograms contained in one syringe unit depend entirely on two numbers: the total milligrams of powder inside the vial and the milliliters of bacteriostatic water added to dissolve it. Dividing the vial total by the water volume and syringe scale gives the exact strength per unit mark. The quick-reference table below shows the micrograms per U-100 unit for common mixes; use the calculator above for any other combination.
+          </p>
+        </div>
+
+        <div class="table-scroll-hint">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          <span>Scroll sideways on mobile to view full table</span>
+        </div>
+
+        <div class="table-responsive">
+          <table class="examples-table">
+            <thead>
+              <tr>
+                <th scope="col">Vial</th>
+                <th scope="col">Water added</th>
+                <th scope="col" class="th-result">mcg per 1 unit (U-100)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>5 mg</strong></td>
+                <td>1 mL</td>
+                <td class="td-result"><span class="draw-pill">50 mcg</span></td>
+              </tr>
+              <tr>
+                <td><strong>5 mg</strong></td>
+                <td>2 mL</td>
+                <td class="td-result"><span class="draw-pill">25 mcg</span></td>
+              </tr>
+              <tr>
+                <td><strong>5 mg</strong></td>
+                <td>3 mL</td>
+                <td class="td-result"><span class="draw-pill">16.7 mcg</span></td>
+              </tr>
+              <tr>
+                <td><strong>5 mg</strong></td>
+                <td>5 mL</td>
+                <td class="td-result"><span class="draw-pill">10 mcg</span></td>
+              </tr>
+              <tr>
+                <td><strong>10 mg</strong></td>
+                <td>1 mL</td>
+                <td class="td-result"><span class="draw-pill">100 mcg</span></td>
+              </tr>
+              <tr>
+                <td><strong>10 mg</strong></td>
+                <td>2 mL</td>
+                <td class="td-result"><span class="draw-pill">50 mcg</span></td>
+              </tr>
+              <tr>
+                <td><strong>10 mg</strong></td>
+                <td>3 mL</td>
+                <td class="td-result"><span class="draw-pill">33.3 mcg</span></td>
+              </tr>
+              <tr>
+                <td><strong>10 mg</strong></td>
+                <td>5 mL</td>
+                <td class="td-result"><span class="draw-pill">20 mcg</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="table-caption">
+          Example: a 250 mcg dose from a 5 mg vial mixed with 2 mL of water is 10 units, because each unit carries 25 mcg.
+        </p>
+      </section>
+
       <!-- 3. FAQ Section -->
       <section class="card content-section" id="faq" aria-labelledby="faq-title">
         <div class="section-header">
@@ -589,6 +685,101 @@
               <p>It waits until all inputs are filled (vial size, BAC water volume, and desired dose). This safety guard ensures you never see a partial, misleading, or incorrect draw calculation.</p>
             </div>
           </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span class="faq-question-text">Does the calculator work for blends with two peptides in one vial?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes — enter the combined total mg printed on the vial label. Reconstitution math only depends on the total powder weight inside the vial and the water volume added, so the calculator handles multi-peptide blend vials the same way as single-peptide vials.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span class="faq-question-text">What does cost per dose mean?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              <p>Cost per dose equals the total vial price divided by the number of doses inside that vial. When you enter the vial price alongside your vial size and target dose, the calculator displays this per-dose cost right inside the result card.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span class="faq-question-text">Can I use a U-50 syringe with this calculator?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes — choose U-50 in the syringe type field before reading your result. A U-50 syringe holds 50 units per milliliter instead of 100, so the displayed syringe unit numbers are halved while the actual liquid volume in mL and micrograms remain completely identical.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span class="faq-question-text">Why does the calculator warn me before I finish entering my dose?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              <p>That safety warning appears whenever the dose value you typed requires more liquid than your selected syringe or vial holds at the current water mix. Adding more bacteriostatic water, picking a larger syringe, or checking for a mg versus mcg mix-up usually resolves it.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- Quick Answers Section -->
+      <section class="card content-section" id="quick-answers" aria-labelledby="quick-answers-title">
+        <div class="section-header">
+          <div class="step-indicator">Quick Answers</div>
+          <h2 id="quick-answers-title" class="section-title">Quick Answers</h2>
+          <p class="section-desc">Clear math and storage summaries linking to our detailed guides.</p>
+        </div>
+
+        <div class="quick-answers-grid">
+          <div class="how-step-card">
+            <div class="how-step-body">
+              <h3 class="how-step-title">What does reconstituting a peptide mean?</h3>
+              <p class="how-step-desc">
+                Reconstituting a peptide means mixing dry, freeze-dried powder with bacteriostatic water to create a clear liquid solution of a known strength. Because manufacturers ship lyophilized peptides without liquid to preserve stability, adding a measured volume of water lets you calculate how many micrograms sit in each syringe unit. You can read every step of the math and terminology in our <a href="how-to-reconstitute-peptides.html">full reconstitution guide</a> before entering your vial numbers above.
+              </p>
+            </div>
+          </div>
+
+          <div class="how-step-card">
+            <div class="how-step-body">
+              <h3 class="how-step-title">Why do syringe units change from vial to vial?</h3>
+              <p class="how-step-desc">
+                Syringe units change from vial to vial because a unit measures liquid volume — 0.01 mL on a standard U-100 syringe — rather than a fixed weight of peptide. Depending on the vial size and how much water was added, the same 10 units on a syringe can hold very different microgram amounts. Whenever you open a new vial or switch water volumes, check the <a href="peptide-units-explained.html">units guide</a> to verify how concentration changes your draw.
+              </p>
+            </div>
+          </div>
+
+          <div class="how-step-card">
+            <div class="how-step-body">
+              <h3 class="how-step-title">How long does a mixed vial last?</h3>
+              <p class="how-step-desc">
+                A mixed peptide vial's usable window depends on both the total doses in the vial and the standard 28–30 day stability limit after reconstitution. You can count the total doses per vial from the calculator result card and check your frequency, but always discard a reconstituted vial 28–30 days after mixing even if liquid remains inside. For temperature rules and shelf-life details, read the <a href="peptide-storage-guide.html">storage guide</a> and follow your vial label.
+              </p>
+            </div>
+          </div>
+
+          <div class="how-step-card">
+            <div class="how-step-body">
+              <h3 class="how-step-title">How much water should you add?</h3>
+              <p class="how-step-desc">
+                How much bacteriostatic water you add to a vial changes the concentration of each syringe mark while keeping the total peptide amount unchanged. Adding more water creates more units per dose and makes small eye-reading slips on the barrel cause smaller percentage errors, whereas adding less water compresses the same dose into fewer units. Compare common water volumes and accuracy math in our <a href="how-much-bac-water.html">water amount guide</a> while following your vial label first.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
