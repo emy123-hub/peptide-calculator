@@ -447,9 +447,9 @@
     const fluidWidth = Math.max(0, stopperFrontX - zeroX);
 
     // Fluid fill color (cyan/blue or red warning if overcapacity)
-    const fluidGradStart = isOverCapacity ? '#fca5a5' : '#38bdf8';
-    const fluidGradEnd = isOverCapacity ? '#ef4444' : '#0284c7';
-    const meniscusColor = isOverCapacity ? '#b91c1c' : '#0369a1';
+    const fluidGradStart = isOverCapacity ? '#E8D79A' : '#88A391';
+    const fluidGradEnd = isOverCapacity ? '#C9A227' : '#526B5A';
+    const meniscusColor = isOverCapacity ? '#8A6D14' : '#3F5446';
 
     // Build SVG parts
     let svg = `<svg viewBox="0 0 ${svgWidth} ${svgHeight}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Visual Syringe at ${units} units">
@@ -484,8 +484,8 @@
       <polygon points="8,${barrelY + barrelHeight / 2 - 1} 13,${barrelY + barrelHeight / 2 - 2} 13,${barrelY + barrelHeight / 2} 8,${barrelY + barrelHeight / 2}" fill="#64748b"/>
       
       <!-- Needle Hub (Luer Slip / Integrated) -->
-      <polygon points="45,${barrelY + barrelHeight / 2 - 7} 68,${barrelY + barrelHeight / 2 - 14} 70,${barrelY + barrelHeight / 2 + 14} 45,${barrelY + barrelHeight / 2 + 7}" fill="#f97316" stroke="#ea580c" stroke-width="1.2"/>
-      <rect x="66" y="${barrelY + barrelHeight / 2 - 11}" width="4" height="22" rx="1" fill="#c2410c"/>
+      <polygon points="45,${barrelY + barrelHeight / 2 - 7} 68,${barrelY + barrelHeight / 2 - 14} 70,${barrelY + barrelHeight / 2 + 14} 45,${barrelY + barrelHeight / 2 + 7}" fill="#C9A227" stroke="#8A6D14" stroke-width="1.2"/>
+      <rect x="66" y="${barrelY + barrelHeight / 2 - 11}" width="4" height="22" rx="1" fill="#8A6D14"/>
     `;
 
     // 2. Plunger Rod & Thumb Rest (Right, extending behind stopper)
@@ -530,7 +530,7 @@
     const calloutX = Math.min(Math.max(stopperFrontX, 50), 550);
     const calloutY = barrelY - 6;
     const badgeText = isOverCapacity ? `⚠️ Over: ${formatNumber(units, 1)} Units` : `${formatNumber(units, 1)} Units`;
-    const badgeColor = isOverCapacity ? '#dc2626' : '#0284c7';
+    const badgeColor = isOverCapacity ? '#C9A227' : '#526B5A';
 
     svg += `
       <!-- Target Marker Line & Pointer -->
@@ -601,12 +601,12 @@
     if (isOverCapacity) {
       // Overcapacity specialized magnifier warning view
       const svg = `<svg viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Magnifier Overcapacity Alert">
-        <rect x="20" y="16" width="${width - 40}" height="76" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
-        <circle cx="55" cy="54" r="16" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
-        <text x="55" y="60" fill="#dc2626" font-family="-apple-system, sans-serif" font-size="16" font-weight="900" text-anchor="middle">!</text>
-        <text x="85" y="46" fill="#991b1b" font-family="-apple-system, sans-serif" font-size="13" font-weight="800">Capacity Exceeded in Selected Syringe</text>
-        <text x="85" y="66" fill="#7f1d1d" font-family="-apple-system, sans-serif" font-size="11" font-weight="600">Requires ${formatNumber(units, 1)} Units • Max Syringe Barrel is ${maxUnits} Units</text>
-        <text x="85" y="82" fill="#b91c1c" font-family="-apple-system, sans-serif" font-size="10" font-weight="500">Switch to a 0.5 mL or 1.0 mL syringe above to view alignment marks.</text>
+        <rect x="20" y="16" width="${width - 40}" height="76" rx="8" fill="#FAF5E4" stroke="#C9A227" stroke-width="2"/>
+        <circle cx="55" cy="54" r="16" fill="#F5ECCB" stroke="#C9A227" stroke-width="1.5"/>
+        <text x="55" y="60" fill="#C9A227" font-family="-apple-system, sans-serif" font-size="16" font-weight="900" text-anchor="middle">!</text>
+        <text x="85" y="46" fill="#8A6D14" font-family="-apple-system, sans-serif" font-size="13" font-weight="800">Capacity Exceeded in Selected Syringe</text>
+        <text x="85" y="66" fill="#0f172a" font-family="-apple-system, sans-serif" font-size="11" font-weight="600">Requires ${formatNumber(units, 1)} Units • Max Syringe Barrel is ${maxUnits} Units</text>
+        <text x="85" y="82" fill="#8A6D14" font-family="-apple-system, sans-serif" font-size="10" font-weight="500">Switch to a 0.5 mL or 1.0 mL syringe above to view alignment marks.</text>
       </svg>`;
       magnifierContainer.innerHTML = svg;
       return;
@@ -627,13 +627,13 @@
     let svg = `<svg viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Magnified Syringe Stopper View">
       <defs>
         <linearGradient id="magFluid" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.85" />
-          <stop offset="100%" stop-color="#0284c7" stop-opacity="0.95" />
+          <stop offset="0%" stop-color="#88A391" stop-opacity="0.85" />
+          <stop offset="100%" stop-color="#526B5A" stop-opacity="0.95" />
         </linearGradient>
       </defs>
 
       <!-- Magnifier Glass Barrel Background -->
-      <rect x="20" y="16" width="${width - 40}" height="76" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+      <rect x="20" y="16" width="${width - 40}" height="76" rx="8" fill="#ffffff" stroke="#526B5A" stroke-width="2"/>
       
       <!-- Fluid in Magnifier -->
       <rect x="22" y="18" width="${Math.max(0, targetX - 22)}" height="72" fill="url(#magFluid)" />
@@ -667,11 +667,11 @@
     // Alignment Target Line & Stopper Guidance
     svg += `
       <!-- Red Alignment Guide Line -->
-      <line x1="${targetX}" y1="12" x2="${targetX}" y2="98" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="4,2"/>
-      <polygon points="${targetX},96 ${targetX - 5},105 ${targetX + 5},105" fill="#dc2626"/>
+      <line x1="${targetX}" y1="12" x2="${targetX}" y2="98" stroke="#C9A227" stroke-width="2.5" stroke-dasharray="4,2"/>
+      <polygon points="${targetX},96 ${targetX - 5},105 ${targetX + 5},105" fill="#C9A227"/>
       
       <!-- Instructional Target Callout -->
-      <text x="${Math.min(Math.max(targetX, 90), width - 90)}" y="112" fill="#dc2626" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" text-anchor="middle">
+      <text x="${Math.min(Math.max(targetX, 90), width - 90)}" y="112" fill="#C9A227" font-family="-apple-system, sans-serif" font-size="10" font-weight="800" text-anchor="middle">
         ▲ ALIGN FRONT EDGE: ${formatNumber(units, 1)} UNITS
       </text>
     `;
