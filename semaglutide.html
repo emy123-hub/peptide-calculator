@@ -11,31 +11,66 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <!-- Header / Nav -->
-  <header class="site-header">
-    <div class="container header-container">
-      <a href="index.html" class="brand">
-        <div class="brand-icon">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="m18 2-4 4 4 4 4-4-4-4Z"/>
-            <path d="m14 6-9.5 9.5a2.12 2.12 0 1 0 3 3L17 9"/>
-            <path d="m9 11 3 3"/>
-            <path d="m5 19-3 3"/>
-          </svg>
-        </div>
-        <div class="brand-text">
-          <span class="brand-title">Peptide<span class="brand-accent">Calc</span></span>
-          <span class="brand-subtitle">Reconstitution & Syringe Calculator</span>
-        </div>
-      </a>
-      <div class="header-badges">
-        <span class="trust-badge">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          Free Tool • No Signup
-        </span>
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-links">
+        <a href="about.html">About</a>
+        <a href="disclaimer.html">Disclaimer</a>
+      </div>
+      <div class="top-bar-socials">
+        <a href="#" class="top-social-link" aria-label="Phone" title="Phone">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="WhatsApp" title="WhatsApp">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="Facebook" title="Facebook">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="X" title="X">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16"/><path d="M20 4L4 20"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="Pinterest" title="Pinterest">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 19l1.8-6.8"/><path d="M9.8 11.6a3.5 3.5 0 1 1 5.6 1.5c-.8.9-2.2.8-2.9 0"/></svg>
+        </a>
       </div>
     </div>
-  </header>
+  </div>
+
+  <!-- Floating Pill Header -->
+  <div class="site-header-wrap">
+    <div class="container">
+      <header class="site-header">
+        <div class="header-container">
+          <a href="index.html" class="brand">
+            <div class="brand-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m18 2-4 4 4 4 4-4-4-4Z"/>
+                <path d="m14 6-9.5 9.5a2.12 2.12 0 1 0 3 3L17 9"/>
+                <path d="m9 11 3 3"/>
+                <path d="m5 19-3 3"/>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-title">MyPeptide<span class="brand-accent">Math</span></span>
+              <span class="brand-subtitle">Reconstitution &amp; Syringe Calculator</span>
+            </div>
+          </a>
+          <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">
+            <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+          <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="index.html#calculators" class="nav-link">Calculators</a>
+            <a href="index.html#guides" class="nav-link">Guides</a>
+            <a href="about.html" class="nav-link">About</a>
+          </nav>
+        </div>
+      </header>
+    </div>
+  </div>
 
   <main class="main-content">
     <div class="container">
@@ -143,12 +178,12 @@
               </div>
               <div class="select-wrapper">
                 <select id="syringe-size" class="form-select">
-                  <option value="u100-100" data-units="100" data-ml="1.0" data-cal="100">1.0 mL (100 Units) — U-100 (Standard)</option>
-                  <option value="u100-50" data-units="50" data-ml="0.5" data-cal="100">0.5 mL (50 Units) — U-100</option>
-                  <option value="u100-30" data-units="30" data-ml="0.3" data-cal="100">0.3 mL (30 Units) — U-100</option>
-                  <option value="u50-50" data-units="50" data-ml="1.0" data-cal="50">1.0 mL (50 Units) — U-50</option>
-                  <option value="u40-40" data-units="40" data-ml="1.0" data-cal="40">1.0 mL (40 Units) — U-40</option>
-                  <option value="u40-20" data-units="20" data-ml="0.5" data-cal="40">0.5 mL (20 Units) — U-40</option>
+                  <option value="u100-100" data-units="100" data-ml="1.0" data-cal="100">1.0 mL (100 Units), U-100 (Standard)</option>
+                  <option value="u100-50" data-units="50" data-ml="0.5" data-cal="100">0.5 mL (50 Units), U-100</option>
+                  <option value="u100-30" data-units="30" data-ml="0.3" data-cal="100">0.3 mL (30 Units), U-100</option>
+                  <option value="u50-50" data-units="50" data-ml="1.0" data-cal="50">1.0 mL (50 Units), U-50</option>
+                  <option value="u40-40" data-units="40" data-ml="1.0" data-cal="40">1.0 mL (40 Units), U-40</option>
+                  <option value="u40-20" data-units="20" data-ml="0.5" data-cal="40">0.5 mL (20 Units), U-40</option>
                 </select>
               </div>
             </div>
@@ -399,7 +434,7 @@
               </div>
               <div class="protocol-stat-item" id="stat-discard-wrap" style="display: none;">
                 <span class="stat-label">Recommended Discard Date:</span>
-                <span class="stat-val" id="out-discard-date">—</span>
+                <span class="stat-val" id="out-discard-date">-</span>
                 <span class="stat-sub">(28 days post-mix)</span>
               </div>
             </div>
@@ -423,7 +458,7 @@
           <p class="section-desc">Accurate syringe measurement without guesswork.</p>
         </div>
         <div style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.65;">
-          <p style="margin-bottom: 0.5rem;">This page does the math for semaglutide vials — calculating your exact syringe units to draw, solution concentration, and total doses per vial based on your inputs.</p>
+          <p style="margin-bottom: 0.5rem;">This page does the math for semaglutide vials, calculating your exact syringe units to draw, solution concentration, and total doses per vial based on your inputs.</p>
           <p>It also tracks vial life and projects your 28-day discard date so you know when to discard the vial. All calculations are mathematical conversions only.</p>
         </div>
       </section>
@@ -498,7 +533,7 @@
         </div>
 
         <p class="table-caption">
-          * Mathematical setups for standard U-100 insulin syringes (100 units = 1.0 mL). Example numbers only — not dose recommendations.
+          * Mathematical setups for standard U-100 insulin syringes (100 units = 1.0 mL). Example numbers only, not dose recommendations.
         </p>
       </section>
 
@@ -566,7 +601,7 @@
               </span>
             </summary>
             <div class="faq-answer">
-              <p><strong>Yes — 1 mg = 1,000 mcg</strong> (pure metric conversion). To convert milligrams (mg) to micrograms (mcg), multiply by 1,000 (0.25 mg × 1,000 = 250 mcg). To convert micrograms to milligrams, divide by 1,000 (250 mcg ÷ 1,000 = 0.25 mg).</p>
+              <p><strong>Yes, 1 mg = 1,000 mcg</strong> (pure metric conversion). To convert milligrams (mg) to micrograms (mcg), multiply by 1,000 (0.25 mg × 1,000 = 250 mcg). To convert micrograms to milligrams, divide by 1,000 (250 mcg ÷ 1,000 = 0.25 mg).</p>
             </div>
           </details>
         </div>
@@ -601,13 +636,57 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-container">
-      <p class="footer-copy">© 2026 PeptideCalc. Dedicated to harm reduction, mathematical clarity, and research accuracy.</p>
-      <p class="footer-legal">For educational & research purposes only. Not intended to diagnose, treat, cure, or prevent any medical condition.</p>
-      <p class="footer-links"><a href="disclaimer.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">Disclaimer</a></p>
+    <div class="container">
+      <div class="footer-panel">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <a href="index.html" class="footer-brand-name">MyPeptide<span class="brand-accent">Math</span></a>
+            <p class="footer-tagline">Free peptide reconstitution calculators and educational math guides.</p>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col-title">Calculators</h3>
+            <ul class="footer-col-list">
+              <li><a href="bpc-157.html">BPC-157</a></li>
+              <li><a href="tb-500.html">TB-500</a></li>
+              <li><a href="semaglutide.html">Semaglutide</a></li>
+              <li><a href="tirzepatide.html">Tirzepatide</a></li>
+              <li><a href="retatrutide.html">Retatrutide</a></li>
+              <li><a href="cjc-1295-ipamorelin.html">CJC-1295 + Ipamorelin</a></li>
+              <li><a href="ghk-cu.html">GHK-Cu</a></li>
+              <li><a href="tesamorelin.html">Tesamorelin</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col-title">Guides</h3>
+            <ul class="footer-col-list">
+              <li><a href="how-to-reconstitute-peptides.html">How to Reconstitute Peptides</a></li>
+              <li><a href="bacteriostatic-water.html">Bacteriostatic Water</a></li>
+              <li><a href="peptide-units-explained.html">Peptide Units Explained</a></li>
+              <li><a href="tirzepatide-dosage-chart.html">Tirzepatide Dosage Chart</a></li>
+              <li><a href="semaglutide-dosage-chart.html">Semaglutide Dosage Chart</a></li>
+              <li><a href="peptide-storage-guide.html">Peptide Storage Guide</a></li>
+              <li><a href="how-to-read-an-insulin-syringe.html">How to Read an Insulin Syringe</a></li>
+              <li><a href="how-much-bac-water.html">How Much BAC Water Should You Add</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col-title">Company</h3>
+            <ul class="footer-col-list">
+              <li><a href="about.html">About</a></li>
+              <li><a href="disclaimer.html">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-legal">For educational &amp; research purposes only. Not intended to diagnose, treat, cure, or prevent any medical condition.</p>
+        <div class="footer-bottom">
+          <p class="footer-copy">© 2026 MyPeptideMath</p>
+          <a href="#" class="footer-whatsapp" aria-label="WhatsApp">WhatsApp</a>
+        </div>
+      </div>
     </div>
   </footer>
 
   <script src="script.js"></script>
+  <script src="nav.js"></script>
 </body>
 </html>

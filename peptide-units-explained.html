@@ -244,31 +244,66 @@
   </style>
 </head>
 <body>
-  <!-- Header / Nav -->
-  <header class="site-header">
-    <div class="container header-container">
-      <a href="index.html" class="brand">
-        <div class="brand-icon">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="m18 2-4 4 4 4 4-4-4-4Z"/>
-            <path d="m14 6-9.5 9.5a2.12 2.12 0 1 0 3 3L17 9"/>
-            <path d="m9 11 3 3"/>
-            <path d="m5 19-3 3"/>
-          </svg>
-        </div>
-        <div class="brand-text">
-          <span class="brand-title">Peptide<span class="brand-accent">Calc</span></span>
-          <span class="brand-subtitle">Reconstitution & Syringe Calculator</span>
-        </div>
-      </a>
-      <div class="header-badges">
-        <span class="trust-badge">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          Educational Guide • Pure Math
-        </span>
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-links">
+        <a href="about.html">About</a>
+        <a href="disclaimer.html">Disclaimer</a>
+      </div>
+      <div class="top-bar-socials">
+        <a href="#" class="top-social-link" aria-label="Phone" title="Phone">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="WhatsApp" title="WhatsApp">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="Facebook" title="Facebook">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="X" title="X">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16"/><path d="M20 4L4 20"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="Pinterest" title="Pinterest">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 19l1.8-6.8"/><path d="M9.8 11.6a3.5 3.5 0 1 1 5.6 1.5c-.8.9-2.2.8-2.9 0"/></svg>
+        </a>
       </div>
     </div>
-  </header>
+  </div>
+
+  <!-- Floating Pill Header -->
+  <div class="site-header-wrap">
+    <div class="container">
+      <header class="site-header">
+        <div class="header-container">
+          <a href="index.html" class="brand">
+            <div class="brand-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m18 2-4 4 4 4 4-4-4-4Z"/>
+                <path d="m14 6-9.5 9.5a2.12 2.12 0 1 0 3 3L17 9"/>
+                <path d="m9 11 3 3"/>
+                <path d="m5 19-3 3"/>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-title">MyPeptide<span class="brand-accent">Math</span></span>
+              <span class="brand-subtitle">Reconstitution &amp; Syringe Calculator</span>
+            </div>
+          </a>
+          <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">
+            <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+          <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="index.html#calculators" class="nav-link">Calculators</a>
+            <a href="index.html#guides" class="nav-link">Guides</a>
+            <a href="about.html" class="nav-link">About</a>
+          </nav>
+        </div>
+      </header>
+    </div>
+  </div>
 
   <main class="main-content">
     <div class="container">
@@ -305,7 +340,7 @@
               This guide explains what each one measures and how they connect, so the calculator's answers stop looking like magic. When you understand the distinction between dry powder weight, liquid volume, and syringe markings, calculating your syringe draw becomes simple and clear.
             </p>
             <p class="article-intro-p" style="background: #f8fafc; border-left: 3px solid var(--primary); padding: 0.65rem 0.85rem; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; font-size: 0.9rem; color: var(--text-muted);">
-              <strong>Important Safety Rule:</strong> This guide explains only unit meanings and conversion maths — what mg, mcg, mL, and syringe units measure, and how to convert between them. It does not give any dose recommendation, describe injection technique, or make any health or benefit claims. All numbers in this article are illustrative examples for maths only.
+              <strong>Important Safety Rule:</strong> This guide explains only unit meanings and conversion maths, covering what mg, mcg, mL, and syringe units measure, and how to convert between them. It does not give any dose recommendation, describe injection technique, or make any health or benefit claims. All numbers in this article are illustrative examples for maths only.
             </p>
           </div>
 
@@ -390,7 +425,7 @@
               To convert milligrams to micrograms, multiply by 1,000 (move the decimal point three places to the right: <code>0.25 mg × 1,000 = 250 mcg</code>). To convert micrograms back to milligrams, divide by 1,000 (move the decimal point three places to the left: <code>250 mcg ÷ 1,000 = 0.25 mg</code>).
             </p>
             <p>
-              <strong>The Classic Mix-Up:</strong> Reading "250" and not checking whether it is mg or mcg is a 1,000-times error — the single most dangerous maths mistake in this hobby, and the reason the calculator on this site always shows the conversion. Mistaking 250 mg for 250 mcg represents an accidental 1,000-fold discrepancy. Always double-check your unit symbol.
+              <strong>The Classic Mix-Up:</strong> Reading "250" and not checking whether it is mg or mcg is a 1,000-times error, the single most dangerous maths mistake in this hobby, and the reason the calculator on this site always shows the conversion. Mistaking 250 mg for 250 mcg represents an accidental 1,000-fold discrepancy. Always double-check your unit symbol.
             </p>
           </div>
         </section>
@@ -449,7 +484,7 @@
 
           <div style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.65; display: flex; flex-direction: column; gap: 0.8rem;">
             <p>
-              A unit is a slice of volume — how much mcg it contains depends entirely on the mix. A syringe barrel has no fixed dose strength of its own until you draw liquid from a dissolved vial.
+              A unit is a slice of volume, so how much mcg it contains depends entirely on the mix. A syringe barrel has no fixed dose strength of its own until you draw liquid from a dissolved vial.
             </p>
             <p>
               Show the connection:
@@ -471,7 +506,7 @@
             </p>
 
             <div class="warning-callout-line">
-              <strong>Important Warning:</strong> Syringe "units" are NOT IU (international units) — IU measures biological activity for certain medicines, while syringe units only measure volume. Never treat them as the same number.
+              <strong>Important Warning:</strong> Syringe "units" are NOT IU (international units). IU measures biological activity for certain medicines, while syringe units only measure volume. Never treat them as the same number.
             </div>
           </div>
         </section>
@@ -545,7 +580,7 @@
 
           <div style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.65; margin-top: 1rem;">
             <p>
-              Then compare the same 250 mcg example in the 1 mL mix: 50 mcg per unit, so <code>250 ÷ 50 = only 5 units</code> — same dose, half the units, because the mix is twice as strong. You can check any vial size or water volume on the <a href="index.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">peptide calculator</a>.
+              Then compare the same 250 mcg example in the 1 mL mix: 50 mcg per unit, so <code>250 ÷ 50 = only 5 units</code>, the same dose in half the units, because the mix is twice as strong. You can check any vial size or water volume on the <a href="index.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">peptide calculator</a>.
             </p>
           </div>
         </section>
@@ -604,7 +639,7 @@
                 </span>
               </summary>
               <div class="faq-answer">
-                <p>No. A unit is volume (0.01 mL on a U-100 syringe). How many mcg it holds depends on the concentration — 25 mcg per unit in one mix, 50 in another.</p>
+                <p>No. A unit is volume (0.01 mL on a U-100 syringe). How many mcg it holds depends on the concentration, such as 25 mcg per unit in one mix, 50 in another.</p>
               </div>
             </details>
 
@@ -628,7 +663,7 @@
                 </span>
               </summary>
               <div class="faq-answer">
-                <p>On a U-100 syringe, yes — 100 units make 1 mL, so every 10 units is 0.1 mL. On other syringe types the marks differ, which is why the calculator asks for the syringe type.</p>
+                <p>On a U-100 syringe, yes, 100 units make 1 mL, so every 10 units is 0.1 mL. On other syringe types the marks differ, which is why the calculator asks for the syringe type.</p>
               </div>
             </details>
 
@@ -640,7 +675,7 @@
                 </span>
               </summary>
               <div class="faq-answer">
-                <p>Because the vial holds thousands of mcg. mg is the practical unit for the whole vial (5 mg), mcg is the practical unit for one small dose (250 mcg) — the same relationship as kilograms and grams.</p>
+                <p>Because the vial holds thousands of mcg. mg is the practical unit for the whole vial (5 mg), mcg is the practical unit for one small dose (250 mcg), the same relationship as kilograms and grams.</p>
               </div>
             </details>
           </div>
@@ -676,11 +711,55 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-container">
-      <p class="footer-copy">© 2026 PeptideCalc. Dedicated to harm reduction, mathematical clarity, and research accuracy.</p>
-      <p class="footer-legal">For educational & research purposes only. Not intended to diagnose, treat, cure, or prevent any medical condition.</p>
-      <p class="footer-links"><a href="disclaimer.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">Disclaimer</a></p>
+    <div class="container">
+      <div class="footer-panel">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <a href="index.html" class="footer-brand-name">MyPeptide<span class="brand-accent">Math</span></a>
+            <p class="footer-tagline">Free peptide reconstitution calculators and educational math guides.</p>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col-title">Calculators</h3>
+            <ul class="footer-col-list">
+              <li><a href="bpc-157.html">BPC-157</a></li>
+              <li><a href="tb-500.html">TB-500</a></li>
+              <li><a href="semaglutide.html">Semaglutide</a></li>
+              <li><a href="tirzepatide.html">Tirzepatide</a></li>
+              <li><a href="retatrutide.html">Retatrutide</a></li>
+              <li><a href="cjc-1295-ipamorelin.html">CJC-1295 + Ipamorelin</a></li>
+              <li><a href="ghk-cu.html">GHK-Cu</a></li>
+              <li><a href="tesamorelin.html">Tesamorelin</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col-title">Guides</h3>
+            <ul class="footer-col-list">
+              <li><a href="how-to-reconstitute-peptides.html">How to Reconstitute Peptides</a></li>
+              <li><a href="bacteriostatic-water.html">Bacteriostatic Water</a></li>
+              <li><a href="peptide-units-explained.html">Peptide Units Explained</a></li>
+              <li><a href="tirzepatide-dosage-chart.html">Tirzepatide Dosage Chart</a></li>
+              <li><a href="semaglutide-dosage-chart.html">Semaglutide Dosage Chart</a></li>
+              <li><a href="peptide-storage-guide.html">Peptide Storage Guide</a></li>
+              <li><a href="how-to-read-an-insulin-syringe.html">How to Read an Insulin Syringe</a></li>
+              <li><a href="how-much-bac-water.html">How Much BAC Water Should You Add</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col-title">Company</h3>
+            <ul class="footer-col-list">
+              <li><a href="about.html">About</a></li>
+              <li><a href="disclaimer.html">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-legal">For educational &amp; research purposes only. Not intended to diagnose, treat, cure, or prevent any medical condition.</p>
+        <div class="footer-bottom">
+          <p class="footer-copy">© 2026 MyPeptideMath</p>
+          <a href="#" class="footer-whatsapp" aria-label="WhatsApp">WhatsApp</a>
+        </div>
+      </div>
     </div>
   </footer>
+  <script src="nav.js"></script>
 </body>
 </html>
