@@ -357,13 +357,28 @@ img, svg {
   }
 }
 
-/* Homepage Hero Banner (sage green gradient fallback when images/hero-vials.jpg is absent) */
+/* Homepage Hero Banner */
 .hero-banner {
   width: 100%;
-  background: linear-gradient(135deg, #4b6b5c 0%, #6b8e7b 55%, #84a593 100%);
-  padding: 3.25rem 1rem;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #4b6b5c;
+  background-image: linear-gradient(rgba(15, 23, 42, 0.45), rgba(15, 23, 42, 0.45)), url('images/hero-vials.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 4rem 1rem;
   text-align: center;
   box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .hero-banner {
+    min-height: 280px;
+    padding: 5rem 1rem;
+  }
 }
 
 .hero-banner-title {
@@ -373,6 +388,7 @@ img, svg {
   letter-spacing: -0.025em;
   line-height: 1.15;
   margin: 0;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
 }
 
 .trust-badge {
