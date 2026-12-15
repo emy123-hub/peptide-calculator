@@ -447,9 +447,9 @@
     const fluidWidth = Math.max(0, stopperFrontX - zeroX);
 
     // Fluid fill color (deep teal-blue or gold warning if overcapacity)
-    const fluidGradStart = isOverCapacity ? '#E8D79A' : '#78BCC4';
-    const fluidGradEnd = isOverCapacity ? '#C9A227' : '#0E7C86';
-    const meniscusColor = isOverCapacity ? '#8A6D14' : '#0B4F5C';
+    const fluidGradStart = isOverCapacity ? '#E8D79A' : '#87BDE8';
+    const fluidGradEnd = isOverCapacity ? '#C9A227' : '#3B82C4';
+    const meniscusColor = isOverCapacity ? '#8A6D14' : '#1E56A0';
 
     // Build SVG parts
     let svg = `<svg viewBox="0 0 ${svgWidth} ${svgHeight}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Visual Syringe at ${units} units">
@@ -530,7 +530,7 @@
     const calloutX = Math.min(Math.max(stopperFrontX, 50), 550);
     const calloutY = barrelY - 6;
     const badgeText = isOverCapacity ? `⚠️ Over: ${formatNumber(units, 1)} Units` : `${formatNumber(units, 1)} Units`;
-    const badgeColor = isOverCapacity ? '#C9A227' : '#0B4F5C';
+    const badgeColor = isOverCapacity ? '#C9A227' : '#1E56A0';
 
     svg += `
       <!-- Target Marker Line & Pointer -->
@@ -627,13 +627,13 @@
     let svg = `<svg viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Magnified Syringe Stopper View">
       <defs>
         <linearGradient id="magFluid" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stop-color="#78BCC4" stop-opacity="0.85" />
-          <stop offset="100%" stop-color="#0E7C86" stop-opacity="0.95" />
+          <stop offset="0%" stop-color="#87BDE8" stop-opacity="0.85" />
+          <stop offset="100%" stop-color="#3B82C4" stop-opacity="0.95" />
         </linearGradient>
       </defs>
 
       <!-- Magnifier Glass Barrel Background -->
-      <rect x="20" y="16" width="${width - 40}" height="76" rx="8" fill="#ffffff" stroke="#0E7C86" stroke-width="2"/>
+      <rect x="20" y="16" width="${width - 40}" height="76" rx="8" fill="#ffffff" stroke="#3B82C4" stroke-width="2"/>
       
       <!-- Fluid in Magnifier -->
       <rect x="22" y="18" width="${Math.max(0, targetX - 22)}" height="72" fill="url(#magFluid)" />

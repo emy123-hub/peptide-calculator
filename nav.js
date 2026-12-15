@@ -225,7 +225,7 @@
       var html = '';
       for (var i = 0; i < currentResults.length; i++) {
         var item = currentResults[i];
-        var badgeClass = (item.label === 'Calculator') ? 'search-badge sage' : 'search-badge gold';
+        var badgeClass = (item.label === 'Calculator') ? 'search-badge blue' : 'search-badge gold';
         html += '<a href="' + escapeHtml(item.url) + '" class="search-result-item" role="option">' +
                   '<span class="search-result-title">' + escapeHtml(item.title) + '</span>' +
                   '<span class="' + badgeClass + '">' + escapeHtml(item.label) + '</span>' +
