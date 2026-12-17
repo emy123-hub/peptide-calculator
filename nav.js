@@ -4,7 +4,7 @@
   var SITE_PAGES = [
     {
       url: 'index.html',
-      title: 'Peptide Reconstitution Calculator | Accurate Syringe Units & Dosage',
+      title: 'Peptide Calculator, 3-Step Syringe Units | MyPeptideMath',
       label: 'Calculator',
       keywords: 'peptide calculator reconstitution syringe units dosage math mcg mg mL U-100 U-50 U-40 vials doses'
     },
