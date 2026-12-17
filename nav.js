@@ -75,6 +75,12 @@
       keywords: 'peptide units explained mg mcg mL syringe unit conversion 1000 iu'
     },
     {
+      url: 'bpc-157-dosage-chart.html',
+      title: 'BPC-157 Dosage Chart',
+      label: 'Chart',
+      keywords: 'bpc-157 bpc 157 dosage chart syringe units 5 mg 10 mg 2 mL bac water conversion table'
+    },
+    {
       url: 'tirzepatide-dosage-chart.html',
       title: 'Tirzepatide Dosage Chart: Units per Dose for Every Vial Size',
       label: 'Chart',

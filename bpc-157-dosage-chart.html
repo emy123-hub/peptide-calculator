@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>BPC-157 Dosage Chart, 12 Syringe Unit Examples | MyPeptideMath</title>
+  <meta name="description" content="Use this bpc-157 dosage chart to convert 5 mg and 10 mg vials into U-100 syringe units. See 12 math examples, dose counts per vial, and fridge storage rules.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Scoped styling for dosage chart page */
+    .chart-container {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .chart-intro-p {
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--text-main);
+      margin-bottom: 0.85rem;
+    }
+    .chart-intro-p:last-child {
+      margin-bottom: 0;
+    }
+    .callout-box {
+      background: linear-gradient(135deg, #EBF4FD 0%, #EBF4FD 100%);
+      border: 1.5px solid #C3DCF5;
+      border-radius: var(--radius-lg);
+      padding: 1.15rem 1.3rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      align-items: flex-start;
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 100%;
+    }
+    @media (min-width: 640px) {
+      .callout-box {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+    .callout-text h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #1E56A0;
+      margin-bottom: 0.25rem;
+    }
+    .callout-text p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+      margin: 0;
+    }
+    .callout-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.65rem 1.2rem;
+      border-radius: var(--radius-md);
+      text-decoration: none;
+      box-shadow: 0 2px 6px rgba(30, 86, 160, 0.3);
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+    }
+    .callout-btn:hover {
+      background: var(--primary-hover);
+    }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.75rem;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    @media (max-width: 640px) {
+      .steps-grid {
+        grid-template-columns: 1fr;
+        gap: 0.65rem;
+      }
+    }
+    .step-card {
+      background: var(--bg-card-subtle);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      box-sizing: border-box;
+      min-width: 0;
+    }
+    .step-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: var(--radius-full);
+      background: var(--primary-light);
+      color: var(--primary-hover);
+      font-size: 0.8rem;
+      font-weight: 800;
+      margin-bottom: 0.2rem;
+    }
+    .step-card-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .step-card-desc {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+    .table-mix-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.15rem 0.75rem;
+      margin-bottom: 1.25rem;
+      box-sizing: border-box;
+      width: 100%;
+    }
+    .table-mix-card:last-child {
+      margin-bottom: 0;
+    }
+    .table-mix-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+    .table-mix-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .table-mix-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: #EBF4FD;
+      color: #1E56A0;
+      border: 1px solid #C3DCF5;
+      padding: 0.2rem 0.6rem;
+      border-radius: var(--radius-full);
+    }
+    .formula-tagline {
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: var(--radius-sm);
+      padding: 0.65rem 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #1E56A0;
+      margin-top: 0.75rem;
+      overflow-x: auto;
+      white-space: nowrap;
+      box-sizing: border-box;
+      width: 100%;
+    }
+    .links-bar {
+      display: flex;
+      justify-content: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin-top: 0.5rem;
+    }
+    .links-bar a {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      font-size: 0.88rem;
+      padding: 0.45rem 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-links">
+        <a href="about.html">About</a>
+        <a href="disclaimer.html">Disclaimer</a>
+      </div>
+      <div class="top-bar-socials">
+        <a href="#" class="top-social-link" aria-label="Phone" title="Phone">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="WhatsApp" title="WhatsApp">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="Facebook" title="Facebook">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="X" title="X">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16"/><path d="M20 4L4 20"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="Pinterest" title="Pinterest">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 19l1.8-6.8"/><path d="M9.8 11.6a3.5 3.5 0 1 1 5.6 1.5c-.8.9-2.2.8-2.9 0"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Pill Header -->
+  <div class="site-header-wrap">
+    <div class="container">
+      <header class="site-header">
+        <div class="header-container">
+          <a href="index.html" class="brand">
+            <img src="images/logo.png" alt="MyPeptideMath logo" class="brand-logo" width="44" height="44">
+            <div class="brand-text">
+              <span class="brand-title">MyPeptide<span class="brand-accent">Math</span></span>
+              <span class="brand-subtitle">Reconstitution &amp; Syringe Calculator</span>
+            </div>
+          </a>
+          <div class="header-search" role="search">
+            <div class="search-input-wrap">
+              <span class="search-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </span>
+              <input type="search" id="site-search-input" class="search-input" placeholder="Search calculators & guides..." aria-label="Search site pages" aria-expanded="false" aria-controls="site-search-results" autocomplete="off">
+            </div>
+            <div id="site-search-results" class="search-results" role="listbox" hidden></div>
+          </div>
+          <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">
+            <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+          <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="index.html#calculators" class="nav-link">Calculators</a>
+            <a href="index.html#guides" class="nav-link">Guides</a>
+            <a href="about.html" class="nav-link">About</a>
+          </nav>
+        </div>
+      </header>
+    </div>
+  </div>
+
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Top Disclaimer Line -->
+      <aside class="disclaimer-banner" role="note" aria-label="Medical Disclaimer">
+        <div class="disclaimer-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/>
+            <line x1="12" y1="9" x2="12" y2="13"/>
+            <line x1="12" y1="17" x2="12.01" y2="17"/>
+          </svg>
+        </div>
+        <div class="disclaimer-text">
+          <strong>Educational &amp; Research Math Only:</strong> This chart is a mathematical conversion reference. It does <em>not</em> recommend dosages, provide medical advice, or describe injection techniques. Always follow instructions from your licensed healthcare provider or manufacturer vial labeling.
+        </div>
+      </aside>
+
+      <div class="chart-container">
+
+        <!-- Intro Card -->
+        <article class="card content-section">
+          <div class="card-header" style="margin-bottom: 1rem;">
+            <div class="step-indicator">Quick Reference Chart</div>
+            <h1 class="card-title" style="font-size: 1.65rem; line-height: 1.25; margin-top: 0.35rem;">BPC-157 Dosage Chart</h1>
+            <p class="card-desc">12 U-100 syringe unit math examples for 5 mg and 10 mg vials mixed with 2 mL of BAC water.</p>
+          </div>
+
+          <div style="margin-bottom: 1.25rem;">
+            <p class="chart-intro-p">
+              This BPC-157 dosage chart shows U-100 syringe unit conversions for 5 mg and 10 mg vials reconstituted with 2 mL of bacteriostatic water. Because syringe units measure liquid volume rather than powder weight, each unit's strength depends on vial size and water volume.
+            </p>
+            <p class="chart-intro-p">
+              Twelve math examples below cover the two most common vial sizes. For other vial sizes, water volumes, or target doses, use the <a href="bpc-157.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">BPC-157 calculator</a> to compute exact units and milliliters.
+            </p>
+            <p class="chart-intro-p" style="background: #f8fafc; border-left: 3px solid var(--primary); padding: 0.65rem 0.85rem; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; font-size: 0.9rem; color: var(--text-muted);">
+              <strong>Math Only Note:</strong> Every microgram figure below is an arithmetic example only. This site never recommends doses, dosing schedules, or injection techniques.
+            </p>
+          </div>
+
+          <!-- Calculator Callout Box -->
+          <div class="callout-box">
+            <div class="callout-text">
+              <h3>Need a different water mix?</h3>
+              <p>Enter any vial size, BAC water volume, and dose in our interactive syringe calculator.</p>
+            </div>
+            <a href="bpc-157.html" class="callout-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m18 2-4 4 4 4 4-4-4-4Z"/><path d="m14 6-9.5 9.5a2.12 2.12 0 1 0 3 3L17 9"/><path d="m9 11 3 3"/><path d="m5 19-3 3"/></svg>
+              Open BPC-157 Calculator
+            </a>
+          </div>
+        </article>
+
+        <!-- Section 1: How the Chart Works -->
+        <section class="card content-section" id="how-chart-works" aria-labelledby="section-1-title">
+          <div class="section-header">
+            <div class="step-indicator">Section 1</div>
+            <h2 id="section-1-title" class="section-title">How the Chart Works</h2>
+            <p class="section-desc">Three arithmetic steps link vial weight, water volume, and syringe units.</p>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-number">1</span>
+              <div class="step-card-title">Convert mg to mcg</div>
+              <div class="step-card-desc">Multiply vial mg by 1,000 (5 mg = 5,000 mcg; 10 mg = 10,000 mcg).</div>
+            </div>
+            <div class="step-card">
+              <span class="step-number">2</span>
+              <div class="step-card-title">Find mcg per Unit</div>
+              <div class="step-card-desc">Divide total mcg by syringe units in your water volume (2 mL = 200 U-100 units).</div>
+            </div>
+            <div class="step-card">
+              <span class="step-number">3</span>
+              <div class="step-card-title">Divide Your Dose</div>
+              <div class="step-card-desc">Divide your example dose in mcg by mcg per unit to get syringe units.</div>
+            </div>
+          </div>
+
+          <div style="margin-top: 1rem; font-size: 0.92rem; color: var(--text-muted); line-height: 1.65;">
+            <p>
+              Reading this BPC-157 dosage chart relies on the standard U-100 syringe scale, where 100 units equal 1 mL. Mixing a vial with 2 mL of BAC water yields 200 units of solution, and dividing total micrograms by 200 gives each unit's strength, explained further in our <a href="peptide-units-explained.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">peptide units guide</a>.
+            </p>
+          </div>
+
+          <div class="formula-tagline">
+            mcg per unit = total vial mcg ÷ (BAC water mL × 100) &nbsp;|&nbsp; Units = example dose mcg ÷ mcg per unit
+          </div>
+        </section>
+
+        <!-- Section 2: 12 Syringe Unit Examples -->
+        <section class="card content-section" id="conversion-tables" aria-labelledby="section-2-title">
+          <div class="section-header">
+            <div class="step-indicator">Section 2</div>
+            <h2 id="section-2-title" class="section-title">12 Syringe Unit Examples (U-100 Syringe)</h2>
+            <p class="section-desc">Seven math examples for a 5 mg vial and five math examples for a 10 mg vial, each mixed with 2 mL of BAC water.</p>
+          </div>
+
+          <!-- Table 1: 5 mg vial + 2 mL BAC water -->
+          <div class="table-mix-card">
+            <div class="table-mix-header">
+              <div class="table-mix-title">5 mg Vial + 2 mL BAC Water (U-100 Syringe)</div>
+              <span class="table-mix-badge">2.5 mg/mL (25 mcg per unit)</span>
+            </div>
+            <div class="table-scroll-hint">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/><polyline points="9 18 3 12 9 6"/></svg>
+              Scroll sideways on mobile to view full table
+            </div>
+            <div class="table-responsive" style="margin-bottom: 0.4rem;">
+              <table class="examples-table">
+                <thead>
+                  <tr>
+                    <th>Example Dose (mcg)</th>
+                    <th class="th-result">U-100 Syringe Units</th>
+                    <th>Liquid Volume (mL)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>100 mcg</strong></td>
+                    <td class="td-result"><span class="draw-pill">4 units</span></td>
+                    <td>0.04 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>150 mcg</strong></td>
+                    <td class="td-result"><span class="draw-pill">6 units</span></td>
+                    <td>0.06 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>200 mcg</strong></td>
+                    <td class="td-result"><span class="draw-pill">8 units</span></td>
+                    <td>0.08 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>250 mcg</strong></td>
+                    <td class="td-result"><span class="draw-pill">10 units</span></td>
+                    <td>0.10 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>300 mcg</strong></td>
+                    <td class="td-result"><span class="draw-pill">12 units</span></td>
+                    <td>0.12 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>400 mcg</strong></td>
+                    <td class="td-result"><span class="draw-pill">16 units</span></td>
+                    <td>0.16 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>500 mcg</strong></td>
+                    <td class="td-result"><span class="draw-pill">20 units</span></td>
+                    <td>0.20 mL</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Table 2: 10 mg vial + 2 mL BAC water -->
+          <div class="table-mix-card">
+            <div class="table-mix-header">
+              <div class="table-mix-title">10 mg Vial + 2 mL BAC Water (U-100 Syringe)</div>
+              <span class="table-mix-badge">5 mg/mL (50 mcg per unit)</span>
+            </div>
+            <div class="table-scroll-hint">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/><polyline points="9 18 3 12 9 6"/></svg>
+              Scroll sideways on mobile to view full table
+            </div>
+            <div class="table-responsive" style="margin-bottom: 0.4rem;">
+              <table class="examples-table">
+                <thead>
+                  <tr>
+                    <th>Example Dose (mcg)</th>
+                    <th class="th-result">U-100 Syringe Units</th>
+                    <th>Liquid Volume (mL)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>100 mcg</strong></td>
+                    <td class="td-result"><span class="draw-pill">2 units</span></td>
+                    <td>0.02 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>250 mcg</strong></td>
+                    <td class="td-result"><span class="draw-pill">5 units</span></td>
+                    <td>0.05 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>500 mcg</strong></td>
+                    <td class="td-result"><span class="draw-pill">10 units</span></td>
+                    <td>0.10 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>750 mcg</strong></td>
+                    <td class="td-result"><span class="draw-pill">15 units</span></td>
+                    <td>0.15 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>1000 mcg (1 mg)</strong></td>
+                    <td class="td-result"><span class="draw-pill">20 units</span></td>
+                    <td>0.20 mL</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <p class="table-caption" style="margin-top: 0.85rem; font-weight: 600; color: var(--text-muted); line-height: 1.55;">
+            All 12 rows above are mathematical conversion examples for 2 mL U-100 mixes only, not dose recommendations. For 1 mL, 3 mL, or 5 mL mixes, enter your numbers in the <a href="bpc-157.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">BPC-157 calculator</a>.
+          </p>
+        </section>
+
+        <!-- Section 3: How Concentration Changes Units -->
+        <section class="card content-section" id="concentration-units" aria-labelledby="section-3-title">
+          <div class="section-header">
+            <div class="step-indicator">Section 3</div>
+            <h2 id="section-3-title" class="section-title">How Concentration Changes Units</h2>
+            <p class="section-desc">Comparing 5 mg versus 10 mg vials and BAC water volumes.</p>
+          </div>
+
+          <div style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.65; display: flex; flex-direction: column; gap: 0.85rem;">
+            <p>
+              Concentration sets how many micrograms sit inside each syringe unit, which explains why figures shift across a BPC-157 dosage chart. Mixing a 5 mg vial with 2 mL gives 25 mcg per unit, so 250 mcg equals 10 units. Mixing a 10 mg vial with the same 2 mL doubles concentration to 50 mcg per unit, cutting 250 mcg to 5 units.
+            </p>
+            <p>
+              Water volume shifts unit counts in the opposite direction while leaving total peptide weight unchanged. Adding more water lowers concentration and raises syringe units per example dose, while less water packs more peptide into fewer units, as shown in our guide on <a href="how-much-bac-water.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">how much BAC water to add</a>.
+            </p>
+          </div>
+        </section>
+
+        <!-- Section 4: How Many Doses in a Vial -->
+        <section class="card content-section" id="doses-per-vial" aria-labelledby="section-4-title">
+          <div class="section-header">
+            <div class="step-indicator">Section 4</div>
+            <h2 id="section-4-title" class="section-title">How Many Doses in a Vial</h2>
+            <p class="section-desc">Simple division counts doses per vial regardless of water volume.</p>
+          </div>
+
+          <div style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.65; display: flex; flex-direction: column; gap: 0.85rem;">
+            <p>
+              Counting total doses in a vial depends only on total micrograms on the label and one example dose size. Because BAC water dilutes powder without changing peptide weight, dividing 5,000 mcg (5 mg) or 10,000 mcg (10 mg) by the example dose gives the exact count.
+            </p>
+            <p>
+              Using that math, a 5 mg vial (5,000 mcg) holds 50 example doses at 100 mcg, 20 at 250 mcg, or 10 at 500 mcg. A 10 mg vial (10,000 mcg) holds 40 example doses at 250 mcg, 20 at 500 mcg, or 10 at 1,000 mcg, subject to refrigerator shelf life.
+            </p>
+          </div>
+        </section>
+
+        <!-- Section 5: Storage Reminder -->
+        <section class="card content-section" id="storage-reminder" aria-labelledby="section-5-title">
+          <div class="section-header">
+            <div class="step-indicator">Section 5</div>
+            <h2 id="section-5-title" class="section-title">Storage Reminder: 28 to 30 Days in the Fridge</h2>
+            <p class="section-desc">Refrigeration and discard-date tracking after mixing.</p>
+          </div>
+
+          <div style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.65; display: flex; flex-direction: column; gap: 0.85rem;">
+            <p>
+              Reconstituted vials belong in the main compartment of a refrigerator at 2 to 8 degrees Celsius and must never be frozen or kept warm. Label the vial with the mixing date and discard any leftover solution after 28 to 30 days, always putting manufacturer instructions first, as explained in our <a href="peptide-storage-guide.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">peptide storage guide</a>.
+            </p>
+          </div>
+        </section>
+
+        <!-- Section 6: FAQ -->
+        <section class="card content-section" id="faq" aria-labelledby="faq-title">
+          <div class="section-header">
+            <div class="step-indicator">Common Questions</div>
+            <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+            <p class="section-desc">Quick answers about reading this conversion chart and syringe units.</p>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-summary">
+                <span class="faq-question-text">How many units is 250 mcg in a 5 mg vial with 2 mL of water?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>On a U-100 syringe, 250 mcg equals exactly 10 units (0.10 mL) when a 5 mg vial is mixed with 2 mL of BAC water because the concentration is 25 mcg per unit. In a 10 mg vial mixed with 2 mL of water, the strength is 50 mcg per unit, so 250 mcg equals 5 units.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question-text">How do I convert mg to mcg when checking a vial?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>Multiply milligrams by 1,000 because 1 mg equals exactly 1,000 mcg. A 5 mg vial holds 5,000 mcg, a 10 mg vial holds 10,000 mcg, and 0.25 mg equals 250 mcg. Review the full 1,000x conversion rules in our <a href="peptide-units-explained.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">peptide units guide</a>.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question-text">Can I use this BPC-157 dosage chart if I mixed with 3 mL instead of 2 mL?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>No, the 12 examples on this chart apply only to a 2 mL BAC water mix on a U-100 syringe. Mixing a 5 mg vial with 3 mL lowers the strength to about 16.7 mcg per unit, so you should enter 3 mL into the <a href="bpc-157.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">BPC-157 calculator</a> for exact units.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question-text">How long can a mixed BPC-157 vial stay in the fridge?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>General storage guidance is to keep the reconstituted vial refrigerated at 2 to 8 degrees Celsius and discard it 28 to 30 days after mixing. Always check the product label first and review our <a href="peptide-storage-guide.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">peptide storage guide</a> for safe handling rules.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <!-- Keep Learning Navigation Section -->
+        <nav class="card content-section" aria-label="Keep Learning" style="text-align: center; padding: 1.25rem 1rem;">
+          <p style="font-size: 0.94rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.25rem;">Keep learning</p>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.75rem;">Explore related calculation tools and reconstitution guides:</p>
+          <div class="links-bar">
+            <a href="bpc-157.html" class="draw-pill">BPC-157 Calculator</a>
+            <a href="peptide-units-explained.html" class="draw-pill">Peptide Units Explained</a>
+            <a href="how-much-bac-water.html" class="draw-pill">How Much BAC Water</a>
+            <a href="peptide-storage-guide.html" class="draw-pill">Peptide Storage Guide</a>
+          </div>
+        </nav>
+
+        <!-- Full Bottom Medical Safety Disclaimer -->
+        <aside class="disclaimer-banner" role="note" aria-label="Full Medical Disclaimer" style="margin-bottom: 2rem;">
+          <div class="disclaimer-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/>
+              <line x1="12" y1="9" x2="12" y2="13"/>
+              <line x1="12" y1="17" x2="12.01" y2="17"/>
+            </svg>
+          </div>
+          <div class="disclaimer-text">
+            <strong>Educational &amp; Research Math Only:</strong> This chart is a mathematical conversion reference. It does not recommend dosages, prescribe protocols, describe injection techniques, or provide medical advice. All numbers and example doses are strictly illustrative mathematical conversions. Always follow instructions from your licensed healthcare provider, prescriber, or manufacturer vial labeling.
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-panel">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <a href="index.html" class="footer-brand-name"><img src="images/logo.png" alt="MyPeptideMath logo" class="footer-brand-logo" width="40" height="40"><span>MyPeptide<span class="brand-accent">Math</span></span></a>
+            <p class="footer-tagline">Free peptide reconstitution calculators and educational math guides.</p>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col-title">Calculators</h3>
+            <ul class="footer-col-list">
+              <li><a href="bpc-157.html">BPC-157</a></li>
+              <li><a href="tb-500.html">TB-500</a></li>
+              <li><a href="semaglutide.html">Semaglutide</a></li>
+              <li><a href="tirzepatide.html">Tirzepatide</a></li>
+              <li><a href="retatrutide.html">Retatrutide</a></li>
+              <li><a href="cjc-1295-ipamorelin.html">CJC-1295 + Ipamorelin</a></li>
+              <li><a href="ghk-cu.html">GHK-Cu</a></li>
+              <li><a href="tesamorelin.html">Tesamorelin</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col-title">Guides</h3>
+            <ul class="footer-col-list">
+              <li><a href="how-to-reconstitute-peptides.html">How to Reconstitute Peptides</a></li>
+              <li><a href="bacteriostatic-water.html">Bacteriostatic Water</a></li>
+              <li><a href="peptide-units-explained.html">Peptide Units Explained</a></li>
+              <li><a href="bpc-157-dosage-chart.html">BPC-157 Dosage Chart</a></li>
+              <li><a href="tirzepatide-dosage-chart.html">Tirzepatide Dosage Chart</a></li>
+              <li><a href="semaglutide-dosage-chart.html">Semaglutide Dosage Chart</a></li>
+              <li><a href="peptide-storage-guide.html">Peptide Storage Guide</a></li>
+              <li><a href="how-to-read-an-insulin-syringe.html">How to Read an Insulin Syringe</a></li>
+              <li><a href="how-much-bac-water.html">How Much BAC Water Should You Add</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col-title">Company</h3>
+            <ul class="footer-col-list">
+              <li><a href="about.html">About</a></li>
+              <li><a href="disclaimer.html">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-legal">For educational &amp; research purposes only. Not intended to diagnose, treat, cure, or prevent any medical condition.</p>
+        <div class="footer-bottom">
+          <p class="footer-copy">© 2026 MyPeptideMath</p>
+          <a href="#" class="footer-whatsapp" aria-label="WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="nav.js"></script>
+</body>
+</html>
