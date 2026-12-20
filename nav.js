@@ -81,6 +81,12 @@
       keywords: 'bpc-157 dosage chart syringe units'
     },
     {
+      url: 'tb-500-dosage-chart.html',
+      title: 'TB-500 Dosage Chart',
+      label: 'Chart',
+      keywords: 'tb-500 dosage chart syringe units'
+    },
+    {
       url: 'tirzepatide-dosage-chart.html',
       title: 'Tirzepatide Dosage Chart: Units per Dose for Every Vial Size',
       label: 'Chart',
