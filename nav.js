@@ -221,7 +221,6 @@
     function closeDropdown() {
       dropdown.hidden = true;
       dropdown.innerHTML = '';
-      input.setAttribute('aria-expanded', 'false');
       currentResults = [];
     }
 
@@ -236,7 +235,6 @@
       if (currentResults.length === 0) {
         dropdown.innerHTML = '<div class="search-empty">No matching page found</div>';
         dropdown.hidden = false;
-        input.setAttribute('aria-expanded', 'true');
         return;
       }
 
@@ -244,14 +242,13 @@
       for (var i = 0; i < currentResults.length; i++) {
         var item = currentResults[i];
         var badgeClass = (item.label === 'Calculator') ? 'search-badge blue' : 'search-badge gold';
-        html += '<a href="' + escapeHtml(item.url) + '" class="search-result-item" role="option">' +
+        html += '<a href="' + escapeHtml(item.url) + '" class="search-result-item">' +
                   '<span class="search-result-title">' + escapeHtml(item.title) + '</span>' +
                   '<span class="' + badgeClass + '">' + escapeHtml(item.label) + '</span>' +
                 '</a>';
       }
       dropdown.innerHTML = html;
       dropdown.hidden = false;
-      input.setAttribute('aria-expanded', 'true');
     }
 
     input.addEventListener('input', function () {

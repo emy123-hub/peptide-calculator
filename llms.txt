@@ -1,0 +1,28 @@
+# MyPeptideMath
+
+MyPeptideMath provides free peptide reconstitution math calculators and educational unit-conversion guides, and gives no medical advice or dose recommendations.
+
+## Pages
+
+- [Peptide Calculator](https://mypeptidemath.com/): Reconstitution and syringe unit math calculator for U-100, U-50, and U-40 syringes.
+- [About This Site](https://mypeptidemath.com/about.html): Explanation of what MyPeptideMath covers and contact information.
+- [What Is Bacteriostatic Water?](https://mypeptidemath.com/bacteriostatic-water.html): Educational overview of bacteriostatic water, sterile water, and the 28-day rule.
+- [BPC-157 Dosage Calculator](https://mypeptidemath.com/bpc-157.html): Reconstitution unit and draw-volume math calculator for BPC-157 vials.
+- [BPC-157 Dosage Chart](https://mypeptidemath.com/bpc-157-dosage-chart.html): 12 U-100 syringe unit conversion examples for 5 mg and 10 mg vials.
+- [CJC-1295 + Ipamorelin Dosage Calculator](https://mypeptidemath.com/cjc-1295-ipamorelin.html): Combined-vial reconstitution unit and volume math calculator.
+- [Disclaimer](https://mypeptidemath.com/disclaimer.html): Full educational and math-only safety disclaimer.
+- [GHK-Cu Dosage Calculator](https://mypeptidemath.com/ghk-cu.html): Reconstitution unit and volume math calculator for 50 mg and 100 mg GHK-Cu vials.
+- [How Much BAC Water Should You Add?](https://mypeptidemath.com/how-much-bac-water.html): Math guide showing how water volume changes concentration and syringe units.
+- [How to Read an Insulin Syringe](https://mypeptidemath.com/how-to-read-an-insulin-syringe.html): Scale-reading math guide for U-100, U-50, and U-40 insulin syringes.
+- [How to Reconstitute Peptides](https://mypeptidemath.com/how-to-reconstitute-peptides.html): Step-by-step beginner guide to peptide reconstitution formulas and examples.
+- [Peptide Storage Guide](https://mypeptidemath.com/peptide-storage-guide.html): Educational storage temperatures, 28 to 30 day shelf life, and discard guidance.
+- [Peptide Units Explained](https://mypeptidemath.com/peptide-units-explained.html): Conversion math guide for mg, mcg, mL, and syringe units.
+- [Retatrutide Dosage Calculator](https://mypeptidemath.com/retatrutide.html): Reconstitution unit and draw-volume math calculator for Retatrutide vials.
+- [Retatrutide Dosage Chart](https://mypeptidemath.com/retatrutide-dosage-chart.html): 12 U-100 syringe unit conversion examples for 10 mg and 20 mg vials.
+- [Semaglutide Dosage Calculator](https://mypeptidemath.com/semaglutide.html): Reconstitution unit and draw-volume math calculator for Semaglutide vials.
+- [Semaglutide Dosage Chart](https://mypeptidemath.com/semaglutide-dosage-chart.html): Mcg-per-unit concentration table and U-100 conversion examples.
+- [TB-500 Dosage Calculator](https://mypeptidemath.com/tb-500.html): Reconstitution unit and draw-volume math calculator for TB-500 vials.
+- [TB-500 Dosage Chart](https://mypeptidemath.com/tb-500-dosage-chart.html): 12 U-100 syringe unit conversion examples for 5 mg and 10 mg vials.
+- [Tesamorelin Dosage Calculator](https://mypeptidemath.com/tesamorelin.html): Reconstitution unit and draw-volume math calculator for Tesamorelin vials.
+- [Tirzepatide Dosage Calculator](https://mypeptidemath.com/tirzepatide.html): Reconstitution unit and draw-volume math calculator for Tirzepatide vials.
+- [Tirzepatide Dosage Chart](https://mypeptidemath.com/tirzepatide-dosage-chart.html): Mcg-per-unit concentration table and U-100 conversion examples.

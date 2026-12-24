@@ -131,6 +131,7 @@ img, svg {
   background: linear-gradient(90deg, #1E56A0 0%, #3B82C4 100%);
   border-bottom: 2px solid #C9A227;
   padding: 0.45rem 0;
+  min-height: 40px;
   font-size: 0.78rem;
   width: 100%;
   box-sizing: border-box;
@@ -203,6 +204,7 @@ img, svg {
   border: 1.5px solid var(--border-light);
   border-radius: 20px;
   padding: 0.6rem 1rem;
+  min-height: 110px;
   box-shadow: var(--shadow-md);
   width: 100%;
   box-sizing: border-box;
@@ -233,18 +235,18 @@ img, svg {
 }
 
 .brand-logo {
+  width: 44px;
   height: 44px;
-  width: auto;
-  max-width: 52px;
+  aspect-ratio: 1 / 1;
   object-fit: contain;
   flex-shrink: 0;
   display: block;
 }
 
 .footer-brand-logo {
+  width: 40px;
   height: 40px;
-  width: auto;
-  max-width: 48px;
+  aspect-ratio: 1 / 1;
   object-fit: contain;
   flex-shrink: 0;
   display: block;
@@ -347,6 +349,7 @@ img, svg {
 .header-search {
   position: relative;
   width: 100%;
+  min-height: 38px;
   flex: 1 0 100%;
   order: 3;
   box-sizing: border-box;
@@ -479,6 +482,7 @@ img, svg {
   .site-header {
     border-radius: var(--radius-full);
     padding: 0.55rem 1.35rem;
+    min-height: 64px;
   }
   .site-header.nav-open {
     border-radius: var(--radius-full);
@@ -523,6 +527,7 @@ img, svg {
   position: relative;
   width: 100%;
   max-width: 100%;
+  aspect-ratio: 2200 / 930;
   background-color: #2B6CB0;
   overflow: hidden;
   box-sizing: border-box;
@@ -532,6 +537,7 @@ img, svg {
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 2200 / 930;
   max-width: 100%;
 }
 
