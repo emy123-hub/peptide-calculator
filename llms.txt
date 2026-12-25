@@ -12,6 +12,7 @@ MyPeptideMath provides free peptide reconstitution math calculators and educatio
 - [CJC-1295 + Ipamorelin Dosage Calculator](https://mypeptidemath.com/cjc-1295-ipamorelin.html): Combined-vial reconstitution unit and volume math calculator.
 - [Disclaimer](https://mypeptidemath.com/disclaimer.html): Full educational and math-only safety disclaimer.
 - [GHK-Cu Dosage Calculator](https://mypeptidemath.com/ghk-cu.html): Reconstitution unit and volume math calculator for 50 mg and 100 mg GHK-Cu vials.
+- [GHK-Cu Dosage Chart](https://mypeptidemath.com/ghk-cu-dosage-chart.html): 12 U-100 syringe unit conversion examples for 50 mg and 100 mg vials.
 - [How Much BAC Water Should You Add?](https://mypeptidemath.com/how-much-bac-water.html): Math guide showing how water volume changes concentration and syringe units.
 - [How to Read an Insulin Syringe](https://mypeptidemath.com/how-to-read-an-insulin-syringe.html): Scale-reading math guide for U-100, U-50, and U-40 insulin syringes.
 - [How to Reconstitute Peptides](https://mypeptidemath.com/how-to-reconstitute-peptides.html): Step-by-step beginner guide to peptide reconstitution formulas and examples.

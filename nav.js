@@ -93,6 +93,12 @@
       keywords: 'retatrutide dosage chart syringe units'
     },
     {
+      url: 'ghk-cu-dosage-chart.html',
+      title: 'GHK-Cu Dosage Chart',
+      label: 'Chart',
+      keywords: 'ghk-cu dosage chart syringe units'
+    },
+    {
       url: 'tirzepatide-dosage-chart.html',
       title: 'Tirzepatide Dosage Chart: Units per Dose for Every Vial Size',
       label: 'Chart',
