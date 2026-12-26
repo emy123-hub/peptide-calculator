@@ -50,7 +50,7 @@
         justify-content: space-between;
       }
     }
-    .callout-text h3 {
+    .callout-text .callout-title {
       font-size: 1.05rem;
       font-weight: 800;
       color: #1E56A0;
@@ -285,73 +285,24 @@
             <p class="card-desc">12 U-100 syringe unit math examples for 5 mg and 10 mg vials mixed with 2 mL of BAC water.</p>
           </div>
 
-          <div style="margin-bottom: 1.25rem;">
+          <div style="margin-bottom: 0.25rem;">
             <p class="chart-intro-p">
               This TB-500 dosage chart shows U-100 syringe unit conversions for 5 mg and 10 mg vials reconstituted with 2 mL of bacteriostatic water. Because syringe units measure liquid volume rather than powder weight, each unit mark's strength depends directly on the vial size and water volume inside the vial.
             </p>
             <p class="chart-intro-p">
-              Twelve math examples below cover the two most common vial sizes. For other vial sizes, water volumes, or target doses, use the <a href="tb-500.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">TB-500 calculator</a> to compute exact syringe units and milliliter draw volumes.
+              Twelve math examples below cover the two most common vial sizes. For other vial sizes, water volumes, or target doses, the interactive calculator linked below computes exact syringe units and milliliter draw volumes.
             </p>
             <p class="chart-intro-p" style="background: #f8fafc; border-left: 3px solid var(--primary); padding: 0.65rem 0.85rem; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; font-size: 0.9rem; color: var(--text-muted);">
               <strong>Math Only Note:</strong> Every microgram figure below is an arithmetic example only. This site never recommends doses, dosing schedules, or injection techniques.
             </p>
           </div>
-
-          <!-- Calculator Callout Box -->
-          <div class="callout-box">
-            <div class="callout-text">
-              <h3>Need a different water mix?</h3>
-              <p>Enter any vial size, BAC water volume, and dose in our interactive syringe calculator.</p>
-            </div>
-            <a href="tb-500.html" class="callout-btn">
-              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m18 2-4 4 4 4 4-4-4-4Z"/><path d="m14 6-9.5 9.5a2.12 2.12 0 1 0 3 3L17 9"/><path d="m9 11 3 3"/><path d="m5 19-3 3"/></svg>
-              Open TB-500 Calculator
-            </a>
-          </div>
         </article>
 
-        <!-- Section 1: How the Chart Works -->
-        <section class="card content-section" id="how-chart-works" aria-labelledby="section-1-title">
+        <!-- Section 1: 12 Syringe Unit Examples -->
+        <section class="card content-section" id="conversion-tables" aria-labelledby="section-1-title">
           <div class="section-header">
             <div class="step-indicator">Section 1</div>
-            <h2 id="section-1-title" class="section-title">How the Chart Works</h2>
-            <p class="section-desc">Three arithmetic steps link vial weight, water volume, and syringe units.</p>
-          </div>
-
-          <div class="steps-grid">
-            <div class="step-card">
-              <span class="step-number">1</span>
-              <div class="step-card-title">Convert mg to mcg</div>
-              <div class="step-card-desc">Multiply vial mg by 1,000 (5 mg = 5,000 mcg; 10 mg = 10,000 mcg).</div>
-            </div>
-            <div class="step-card">
-              <span class="step-number">2</span>
-              <div class="step-card-title">Find mcg per Unit</div>
-              <div class="step-card-desc">Divide total mcg by syringe units in your water volume (2 mL = 200 U-100 units).</div>
-            </div>
-            <div class="step-card">
-              <span class="step-number">3</span>
-              <div class="step-card-title">Divide Your Dose</div>
-              <div class="step-card-desc">Divide your example dose in mcg by mcg per unit to get syringe units.</div>
-            </div>
-          </div>
-
-          <div style="margin-top: 1rem; font-size: 0.92rem; color: var(--text-muted); line-height: 1.65;">
-            <p>
-              Reading this TB-500 dosage chart starts with the standard U-100 syringe scale, where 100 units equal 1 mL. Mixing a vial with 2 mL of BAC water yields 200 units of solution, and dividing total micrograms by 200 gives each unit's strength, explained further in our <a href="peptide-units-explained.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">peptide units guide</a>.
-            </p>
-          </div>
-
-          <div class="formula-tagline">
-            mcg per unit = total vial mcg ÷ (BAC water mL × 100) &nbsp;|&nbsp; Units = example dose mcg ÷ mcg per unit
-          </div>
-        </section>
-
-        <!-- Section 2: 12 Syringe Unit Examples -->
-        <section class="card content-section" id="conversion-tables" aria-labelledby="section-2-title">
-          <div class="section-header">
-            <div class="step-indicator">Section 2</div>
-            <h2 id="section-2-title" class="section-title">12 Syringe Unit Examples (U-100 Syringe)</h2>
+            <h2 id="section-1-title" class="section-title">12 Syringe Unit Examples (U-100 Syringe)</h2>
             <p class="section-desc">Six math examples for a 5 mg vial and six math examples for a 10 mg vial, each mixed with 2 mL of BAC water.</p>
           </div>
 
@@ -408,6 +359,18 @@
                 </tbody>
               </table>
             </div>
+          </div>
+
+          <!-- Calculator Callout Box -->
+          <div class="callout-box" style="margin-bottom: 1.25rem;">
+            <div class="callout-text">
+              <p class="callout-title"><strong>Need a different water mix?</strong></p>
+              <p>Enter any vial size, BAC water volume, and dose in our interactive syringe calculator.</p>
+            </div>
+            <a href="tb-500.html" class="callout-btn">
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m18 2-4 4 4 4 4-4-4-4Z"/><path d="m14 6-9.5 9.5a2.12 2.12 0 1 0 3 3L17 9"/><path d="m9 11 3 3"/><path d="m5 19-3 3"/></svg>
+              Open TB-500 Calculator
+            </a>
           </div>
 
           <!-- Table 2: 10 mg vial + 2 mL BAC water -->
@@ -470,6 +433,43 @@
           </p>
         </section>
 
+        <!-- Section 2: How the Chart Works -->
+        <section class="card content-section" id="how-chart-works" aria-labelledby="section-2-title">
+          <div class="section-header">
+            <div class="step-indicator">Section 2</div>
+            <h2 id="section-2-title" class="section-title">How the Chart Works</h2>
+            <p class="section-desc">Three arithmetic steps link vial weight, water volume, and syringe units.</p>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-number">1</span>
+              <div class="step-card-title">Convert mg to mcg</div>
+              <div class="step-card-desc">Multiply vial mg by 1,000 (5 mg = 5,000 mcg; 10 mg = 10,000 mcg).</div>
+            </div>
+            <div class="step-card">
+              <span class="step-number">2</span>
+              <div class="step-card-title">Find mcg per Unit</div>
+              <div class="step-card-desc">Divide total mcg by syringe units in your water volume (2 mL = 200 U-100 units).</div>
+            </div>
+            <div class="step-card">
+              <span class="step-number">3</span>
+              <div class="step-card-title">Divide Your Dose</div>
+              <div class="step-card-desc">Divide your example dose in mcg by mcg per unit to get syringe units.</div>
+            </div>
+          </div>
+
+          <div style="margin-top: 1rem; font-size: 0.92rem; color: var(--text-muted); line-height: 1.65;">
+            <p>
+              Reading this chart starts with the standard U-100 syringe scale, where 100 units equal 1 mL. Mixing a vial with 2 mL of BAC water yields 200 units of solution, and dividing total micrograms by 200 gives each unit's strength, explained further in our <a href="peptide-units-explained.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">peptide units guide</a>.
+            </p>
+          </div>
+
+          <div class="formula-tagline">
+            mcg per unit = total vial mcg ÷ (BAC water mL × 100) &nbsp;|&nbsp; Units = example dose mcg ÷ mcg per unit
+          </div>
+        </section>
+
         <!-- Section 3: How Concentration Changes Units -->
         <section class="card content-section" id="concentration-units" aria-labelledby="section-3-title">
           <div class="section-header">
@@ -480,10 +480,10 @@
 
           <div style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.65; display: flex; flex-direction: column; gap: 0.85rem;">
             <p>
-              Concentration sets how many micrograms sit inside each syringe unit, which explains why unit numbers shift across a TB-500 dosage chart. Mixing a 5 mg vial with 2 mL gives 25 mcg per unit, so 1000 mcg equals 40 units. Mixing a 10 mg vial with the same 2 mL doubles concentration to 50 mcg per unit, cutting 1000 mcg to 20 units.
+              Concentration sets how many micrograms sit inside each syringe unit, which explains why unit numbers shift across the tables above. Mixing a 5 mg vial with 2 mL gives 25 mcg per unit, so 1000 mcg equals 40 units. Mixing a 10 mg vial with the same 2 mL doubles concentration to 50 mcg per unit, cutting 1000 mcg to 20 units.
             </p>
             <p>
-              Water volume shifts unit numbers in the opposite direction while keeping total peptide mass unchanged. Adding more water creates a weaker solution and raises units per example dose, while less water packs more peptide into fewer units. You can compare the exact same math rules on our <a href="bpc-157-dosage-chart.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">BPC-157 dosage chart</a> for side-by-side 2 mL reference tables.
+              Water volume shifts unit numbers in the opposite direction while keeping total peptide mass unchanged. Adding more water creates a weaker solution and raises units per example dose, while less water packs more peptide into fewer units. You can compare full water volume examples in our guide on <a href="how-much-bac-water.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">how much BAC water to add</a>.
             </p>
           </div>
         </section>
@@ -556,7 +556,7 @@
 
             <details class="faq-item">
               <summary class="faq-summary">
-                <span class="faq-question-text">Can I use this TB-500 dosage chart if I mixed with 3 mL instead of 2 mL?</span>
+                <span class="faq-question-text">Can I use this chart if I mixed with 3 mL instead of 2 mL?</span>
                 <span class="faq-chevron" aria-hidden="true">
                   <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
                 </span>
@@ -586,7 +586,7 @@
           <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.75rem;">Explore related calculation tools and reconstitution guides:</p>
           <div class="links-bar">
             <a href="tb-500.html" class="draw-pill">TB-500 Calculator</a>
-            <a href="bpc-157-dosage-chart.html" class="draw-pill">BPC-157 Dosage Chart</a>
+            <a href="how-much-bac-water.html" class="draw-pill">How Much BAC Water</a>
             <a href="peptide-units-explained.html" class="draw-pill">Peptide Units Explained</a>
             <a href="peptide-storage-guide.html" class="draw-pill">Peptide Storage Guide</a>
           </div>

@@ -50,7 +50,7 @@
         justify-content: space-between;
       }
     }
-    .callout-text h3 {
+    .callout-text .callout-title {
       font-size: 1.05rem;
       font-weight: 800;
       color: #1E56A0;
@@ -285,75 +285,24 @@
             <p class="card-desc">Units per dose for 10 mg, 20 mg, and 30 mg vials across common BAC water amounts.</p>
           </div>
 
-          <div style="margin-bottom: 1.25rem;">
+          <div style="margin-bottom: 0.25rem;">
             <p class="chart-intro-p">
-              The same dose of tirzepatide can mean very different syringe units depending on the vial size and how much BAC water was added. Because the lyophilized powder dissolves into liquid, the amount of bacteriostatic water directly determines the strength of each syringe unit mark.
+              This tirzepatide dosage chart shows how the same dose can mean very different syringe units depending on the vial size and how much BAC water was added. Because the lyophilized powder dissolves into liquid, the amount of bacteriostatic water directly determines the strength of each syringe unit mark.
             </p>
             <p class="chart-intro-p">
-              This chart does that conversion for the common vial sizes (10 mg, 20 mg, and 30 mg). If you are using any other vial size, water volume, or custom dose, the full <a href="tirzepatide.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">tirzepatide calculator</a> works out any other combination automatically with interactive syringe markings.
+              The conversion tables below cover the common vial sizes (10 mg, 20 mg, and 30 mg). For any other vial size, water volume, or custom dose, use the calculator linked below to compute exact interactive syringe markings.
             </p>
             <p class="chart-intro-p" style="background: #f8fafc; border-left: 3px solid var(--primary); padding: 0.65rem 0.85rem; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; font-size: 0.9rem; color: var(--text-muted);">
               <strong>Important Safety Rule:</strong> This conversion chart is pure mathematics. It does not recommend any dose, starting dose, or weekly titration schedule. Every dose number shown below is strictly an illustrative mathematical example.
             </p>
           </div>
-
-          <!-- Calculator Callout Box -->
-          <div class="callout-box">
-            <div class="callout-text">
-              <h3>Need a custom calculation?</h3>
-              <p>Calculate any custom vial size, water volume, and dose with the interactive visual syringe.</p>
-            </div>
-            <a href="tirzepatide.html" class="callout-btn">
-              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m18 2-4 4 4 4 4-4-4-4Z"/><path d="m14 6-9.5 9.5a2.12 2.12 0 1 0 3 3L17 9"/><path d="m9 11 3 3"/><path d="m5 19-3 3"/></svg>
-              Open Tirzepatide Calculator
-            </a>
-          </div>
         </article>
 
-        <!-- Section 1: How to Read This Chart -->
-        <section class="card content-section" id="how-to-read" aria-labelledby="section-1-title">
+        <!-- Section 1: Chart 1: Mcg per Unit by Vial Size and Water Amount -->
+        <section class="card content-section" id="chart-1" aria-labelledby="section-1-title">
           <div class="section-header">
             <div class="step-indicator">Section 1</div>
-            <h2 id="section-1-title" class="section-title">How to Read This Chart</h2>
-            <p class="section-desc">Follow these three simple steps to find your conversion.</p>
-          </div>
-
-          <div class="steps-grid">
-            <div class="step-card">
-              <span class="step-number">1</span>
-              <div class="step-card-title">Find Your Vial Size</div>
-              <div class="step-card-desc">
-                Identify your total vial milligrams printed on the label (10 mg, 20 mg, or 30 mg).
-              </div>
-            </div>
-
-            <div class="step-card">
-              <span class="step-number">2</span>
-              <div class="step-card-title">Find Your Water Amount</div>
-              <div class="step-card-desc">
-                Locate the amount of BAC water you mixed with to read the mcg per unit in Chart 1.
-              </div>
-            </div>
-
-            <div class="step-card">
-              <span class="step-number">3</span>
-              <div class="step-card-title">Read Syringe Units</div>
-              <div class="step-card-desc">
-                In the tables below, find your prescribed dose in mcg (or mg) to see the units to draw.
-              </div>
-            </div>
-          </div>
-
-          <p style="font-size: 0.9rem; font-weight: 600; color: var(--text-muted); margin-top: 1rem;">
-            1 mg = 1,000 mcg, and the chart lists doses in both.
-          </p>
-        </section>
-
-        <!-- Section 2: Chart 1: Mcg per Unit by Vial Size and Water Amount -->
-        <section class="card content-section" id="chart-1" aria-labelledby="section-2-title">
-          <div class="section-header">
-            <div class="step-indicator">Section 2</div>
-            <h2 id="section-2-title" class="section-title">Chart 1: Mcg per Unit by Vial Size and Water Amount</h2>
+            <h2 id="section-1-title" class="section-title">Chart 1: Mcg per Unit by Vial Size and Water Amount</h2>
             <p class="section-desc">Strength per syringe unit tick mark on a standard U-100 syringe (100 units = 1.0 mL).</p>
           </div>
 
@@ -402,6 +351,57 @@
           <div class="formula-tagline">
             Mcg per unit = vial mg × 1,000 ÷ water mL ÷ 100
           </div>
+
+          <!-- Calculator Callout Box -->
+          <div class="callout-box" style="margin-top: 1.25rem;">
+            <div class="callout-text">
+              <p class="callout-title"><strong>Need a custom calculation?</strong></p>
+              <p>Calculate any custom vial size, water volume, and dose with the interactive visual syringe.</p>
+            </div>
+            <a href="tirzepatide.html" class="callout-btn">
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m18 2-4 4 4 4 4-4-4-4Z"/><path d="m14 6-9.5 9.5a2.12 2.12 0 1 0 3 3L17 9"/><path d="m9 11 3 3"/><path d="m5 19-3 3"/></svg>
+              Open Tirzepatide Calculator
+            </a>
+          </div>
+        </section>
+
+        <!-- Section 2: How to Read This Chart -->
+        <section class="card content-section" id="how-to-read" aria-labelledby="section-2-title">
+          <div class="section-header">
+            <div class="step-indicator">Section 2</div>
+            <h2 id="section-2-title" class="section-title">How to Read This Chart</h2>
+            <p class="section-desc">Follow these three simple steps to find your conversion.</p>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-number">1</span>
+              <div class="step-card-title">Find Your Vial Size</div>
+              <div class="step-card-desc">
+                Identify your total vial milligrams printed on the label (10 mg, 20 mg, or 30 mg).
+              </div>
+            </div>
+
+            <div class="step-card">
+              <span class="step-number">2</span>
+              <div class="step-card-title">Find Your Water Amount</div>
+              <div class="step-card-desc">
+                Locate the amount of BAC water you mixed with to read the mcg per unit in Chart 1.
+              </div>
+            </div>
+
+            <div class="step-card">
+              <span class="step-number">3</span>
+              <div class="step-card-title">Read Syringe Units</div>
+              <div class="step-card-desc">
+                In the tables below, find your prescribed dose in mcg (or mg) to see the units to draw.
+              </div>
+            </div>
+          </div>
+
+          <p style="font-size: 0.9rem; font-weight: 600; color: var(--text-muted); margin-top: 1rem;">
+            1 mg = 1,000 mcg, and the chart lists doses in both.
+          </p>
         </section>
 
         <!-- Section 3: Chart 2: Example Doses in Units -->
