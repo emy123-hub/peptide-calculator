@@ -25,5 +25,6 @@ MyPeptideMath provides free peptide reconstitution math calculators and educatio
 - [TB-500 Dosage Calculator](https://mypeptidemath.com/tb-500.html): Reconstitution unit and draw-volume math calculator for TB-500 vials.
 - [TB-500 Dosage Chart](https://mypeptidemath.com/tb-500-dosage-chart.html): 12 U-100 syringe unit conversion examples for 5 mg and 10 mg vials.
 - [Tesamorelin Dosage Calculator](https://mypeptidemath.com/tesamorelin.html): Reconstitution unit and draw-volume math calculator for Tesamorelin vials.
+- [Tesamorelin Dosage Chart](https://mypeptidemath.com/tesamorelin-dosage-chart.html): 12 U-100 syringe unit conversion examples for 10 mg and 20 mg vials.
 - [Tirzepatide Dosage Calculator](https://mypeptidemath.com/tirzepatide.html): Reconstitution unit and draw-volume math calculator for Tirzepatide vials.
 - [Tirzepatide Dosage Chart](https://mypeptidemath.com/tirzepatide-dosage-chart.html): Mcg-per-unit concentration table and U-100 conversion examples.

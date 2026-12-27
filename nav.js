@@ -99,6 +99,12 @@
       keywords: 'ghk-cu dosage chart syringe units'
     },
     {
+      url: 'tesamorelin-dosage-chart.html',
+      title: 'Tesamorelin Dosage Chart',
+      label: 'Chart',
+      keywords: 'tesamorelin dosage chart syringe units'
+    },
+    {
       url: 'tirzepatide-dosage-chart.html',
       title: 'Tirzepatide Dosage Chart: Units per Dose for Every Vial Size',
       label: 'Chart',
