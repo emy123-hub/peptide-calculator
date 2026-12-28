@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>CJC-1295 Ipamorelin Dosage Chart | MyPeptideMath</title>
+  <meta name="description" content="Use this CJC-1295 Ipamorelin dosage chart for 5 mg + 5 mg blend vials mixed with 2 mL or 2.5 mL BAC water to see U-100 syringe units and draws per vial.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Scoped styling for dosage chart page */
+    .chart-container {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .chart-intro-p {
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--text-main);
+      margin-bottom: 0.85rem;
+    }
+    .chart-intro-p:last-child {
+      margin-bottom: 0;
+    }
+    .callout-box {
+      background: linear-gradient(135deg, #EBF4FD 0%, #EBF4FD 100%);
+      border: 1.5px solid #C3DCF5;
+      border-radius: var(--radius-lg);
+      padding: 1.15rem 1.3rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      align-items: flex-start;
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 100%;
+    }
+    @media (min-width: 640px) {
+      .callout-box {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+    .callout-text .callout-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #1E56A0;
+      margin-bottom: 0.25rem;
+    }
+    .callout-text p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+      margin: 0;
+    }
+    .callout-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 0.65rem 1.2rem;
+      border-radius: var(--radius-md);
+      text-decoration: none;
+      box-shadow: 0 2px 6px rgba(30, 86, 160, 0.3);
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+    }
+    .callout-btn:hover {
+      background: var(--primary-hover);
+    }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.75rem;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    @media (max-width: 640px) {
+      .steps-grid {
+        grid-template-columns: 1fr;
+        gap: 0.65rem;
+      }
+    }
+    .step-card {
+      background: var(--bg-card-subtle);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      box-sizing: border-box;
+      min-width: 0;
+    }
+    .step-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: var(--radius-full);
+      background: var(--primary-light);
+      color: var(--primary-hover);
+      font-size: 0.8rem;
+      font-weight: 800;
+      margin-bottom: 0.2rem;
+    }
+    .step-card-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .step-card-desc {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+    .table-mix-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.15rem 0.75rem;
+      margin-bottom: 1.25rem;
+      box-sizing: border-box;
+      width: 100%;
+    }
+    .table-mix-card:last-child {
+      margin-bottom: 0;
+    }
+    .table-mix-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+    .table-mix-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+    .table-mix-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: #EBF4FD;
+      color: #1E56A0;
+      border: 1px solid #C3DCF5;
+      padding: 0.2rem 0.6rem;
+      border-radius: var(--radius-full);
+    }
+    .formula-tagline {
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: var(--radius-sm);
+      padding: 0.65rem 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #1E56A0;
+      margin-top: 0.75rem;
+      overflow-x: auto;
+      white-space: nowrap;
+      box-sizing: border-box;
+      width: 100%;
+    }
+    .links-bar {
+      display: flex;
+      justify-content: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin-top: 0.5rem;
+    }
+    .links-bar a {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      font-size: 0.88rem;
+      padding: 0.45rem 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-links">
+        <a href="about.html">About</a>
+        <a href="disclaimer.html">Disclaimer</a>
+      </div>
+      <div class="top-bar-socials">
+        <a href="#" class="top-social-link" aria-label="Phone" title="Phone">
+          <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="WhatsApp" title="WhatsApp">
+          <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="Facebook" title="Facebook">
+          <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="X" title="X">
+          <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16"/><path d="M20 4L4 20"/></svg>
+        </a>
+        <a href="#" class="top-social-link" aria-label="Pinterest" title="Pinterest">
+          <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 19l1.8-6.8"/><path d="M9.8 11.6a3.5 3.5 0 1 1 5.6 1.5c-.8.9-2.2.8-2.9 0"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Pill Header -->
+  <div class="site-header-wrap">
+    <div class="container">
+      <header class="site-header">
+        <div class="header-container">
+          <a href="index.html" class="brand">
+            <img src="images/logo.png" alt="MyPeptideMath logo" class="brand-logo" width="44" height="44">
+            <div class="brand-text">
+              <span class="brand-title">MyPeptide<span class="brand-accent">Math</span></span>
+              <span class="brand-subtitle">Reconstitution &amp; Syringe Calculator</span>
+            </div>
+          </a>
+          <div class="header-search" role="search">
+            <div class="search-input-wrap">
+              <span class="search-icon" aria-hidden="true">
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </span>
+              <input type="search" id="site-search-input" class="search-input" placeholder="Search calculators & guides..." aria-label="Search calculators and guides" aria-controls="site-search-results" autocomplete="off">
+            </div>
+            <div id="site-search-results" class="search-results" role="region" aria-label="Search results" hidden></div>
+          </div>
+          <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">
+            <svg aria-hidden="true" class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            <svg aria-hidden="true" class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+          <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="index.html#calculators" class="nav-link">Calculators</a>
+            <a href="index.html#guides" class="nav-link">Guides</a>
+            <a href="about.html" class="nav-link">About</a>
+          </nav>
+        </div>
+      </header>
+    </div>
+  </div>
+
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Top Disclaimer Line -->
+      <aside class="disclaimer-banner" role="note" aria-label="Medical Disclaimer">
+        <div class="disclaimer-icon">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/>
+            <line x1="12" y1="9" x2="12" y2="13"/>
+            <line x1="12" y1="17" x2="12.01" y2="17"/>
+          </svg>
+        </div>
+        <div class="disclaimer-text">
+          <strong>Educational &amp; Research Math Only:</strong> This reference chart covers arithmetic conversions only. It does <em>not</em> recommend dosages, prescribe protocols, make health claims, or describe injection techniques. Always follow instructions from your licensed healthcare provider or manufacturer vial labeling.
+        </div>
+      </aside>
+
+      <div class="chart-container">
+
+        <!-- Intro Card -->
+        <article class="card content-section">
+          <div class="card-header" style="margin-bottom: 1rem;">
+            <div class="step-indicator">Blend Conversion Reference</div>
+            <h1 class="card-title" style="font-size: 1.65rem; line-height: 1.25; margin-top: 0.35rem;">CJC-1295 + Ipamorelin Dosage Chart</h1>
+            <p class="card-desc">U-100 syringe unit conversions for 5 mg + 5 mg blend vials mixed with 2 mL or 2.5 mL of BAC water.</p>
+          </div>
+
+          <div style="margin-bottom: 0.25rem;">
+            <p class="chart-intro-p">
+              This CJC-1295 Ipamorelin dosage chart converts 5 mg + 5 mg blend vials reconstituted with 2 mL or 2.5 mL of bacteriostatic water into U-100 syringe units. Because a 5 mg + 5 mg blend vial holds 5 mg of CJC-1295 and 5 mg of Ipamorelin inside the same liquid, each peptide is calculated separately on its own 5 mg amount, never on the combined 10 mg weight.
+            </p>
+            <p class="chart-intro-p">
+              Drawing any unit mark shown in the tables below delivers the listed microgram amount of each peptide at the same time. Other water volumes and custom vial strengths can also be checked in the interactive blend calculator linked below the first table.
+            </p>
+            <p class="chart-intro-p" style="background: #f8fafc; border-left: 3px solid var(--primary); padding: 0.65rem 0.85rem; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; font-size: 0.9rem; color: var(--text-muted);">
+              <strong>Math Only Note:</strong> Every number below is an arithmetic example for unit conversion only. Nothing on this page is a dose recommendation or medical guidance.
+            </p>
+          </div>
+        </article>
+
+        <!-- Section 1: Blend Conversion Tables -->
+        <section class="card content-section" id="conversion-tables" aria-labelledby="section-1-title">
+          <div class="section-header">
+            <div class="step-indicator">Section 1</div>
+            <h2 id="section-1-title" class="section-title">5 mg + 5 mg Blend Conversion Tables (U-100 Syringe)</h2>
+            <p class="section-desc">Each row lists the microgram example amount of each peptide delivered by one draw.</p>
+          </div>
+
+          <!-- Table 1: 5 mg + 5 mg blend + 2 mL BAC water -->
+          <div class="table-mix-card">
+            <div class="table-mix-header">
+              <div class="table-mix-title">5 mg + 5 mg Blend Vial + 2 mL BAC Water (U-100 Syringe)</div>
+              <span class="table-mix-badge">2.5 mg/mL each (25 mcg per unit of each)</span>
+            </div>
+            <div class="table-scroll-hint">
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/><polyline points="9 18 3 12 9 6"/></svg>
+              Scroll sideways on mobile to view full table
+            </div>
+            <div class="table-responsive" style="margin-bottom: 0.4rem;">
+              <table class="examples-table">
+                <thead>
+                  <tr>
+                    <th>Amount of Each Peptide</th>
+                    <th class="th-result">U-100 Syringe Units</th>
+                    <th>Liquid Volume (mL)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>100 mcg of each</strong></td>
+                    <td class="td-result"><span class="draw-pill">4 units</span></td>
+                    <td>0.04 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>200 mcg of each</strong></td>
+                    <td class="td-result"><span class="draw-pill">8 units</span></td>
+                    <td>0.08 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>300 mcg of each</strong></td>
+                    <td class="td-result"><span class="draw-pill">12 units</span></td>
+                    <td>0.12 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>400 mcg of each</strong></td>
+                    <td class="td-result"><span class="draw-pill">16 units</span></td>
+                    <td>0.16 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>500 mcg of each</strong></td>
+                    <td class="td-result"><span class="draw-pill">20 units</span></td>
+                    <td>0.20 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>600 mcg of each</strong></td>
+                    <td class="td-result"><span class="draw-pill">24 units</span></td>
+                    <td>0.24 mL</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Calculator Callout Box -->
+          <div class="callout-box" style="margin-bottom: 1.25rem;">
+            <div class="callout-text">
+              <p class="callout-title"><strong>Need a different water mix?</strong></p>
+              <p>Check any BAC water volume or vial strength with the interactive CJC-1295 + Ipamorelin calculator.</p>
+            </div>
+            <a href="cjc-1295-ipamorelin.html" class="callout-btn">
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m18 2-4 4 4 4 4-4-4-4Z"/><path d="m14 6-9.5 9.5a2.12 2.12 0 1 0 3 3L17 9"/><path d="m9 11 3 3"/><path d="m5 19-3 3"/></svg>
+              Open Blend Calculator
+            </a>
+          </div>
+
+          <!-- Table 2: 5 mg + 5 mg blend + 2.5 mL BAC water -->
+          <div class="table-mix-card">
+            <div class="table-mix-header">
+              <div class="table-mix-title">5 mg + 5 mg Blend Vial + 2.5 mL BAC Water (U-100 Syringe)</div>
+              <span class="table-mix-badge">2 mg/mL each (20 mcg per unit of each)</span>
+            </div>
+            <div class="table-scroll-hint">
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/><polyline points="9 18 3 12 9 6"/></svg>
+              Scroll sideways on mobile to view full table
+            </div>
+            <div class="table-responsive" style="margin-bottom: 0.4rem;">
+              <table class="examples-table">
+                <thead>
+                  <tr>
+                    <th>Amount of Each Peptide</th>
+                    <th class="th-result">U-100 Syringe Units</th>
+                    <th>Liquid Volume (mL)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>100 mcg of each</strong></td>
+                    <td class="td-result"><span class="draw-pill">5 units</span></td>
+                    <td>0.05 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>200 mcg of each</strong></td>
+                    <td class="td-result"><span class="draw-pill">10 units</span></td>
+                    <td>0.10 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>300 mcg of each</strong></td>
+                    <td class="td-result"><span class="draw-pill">15 units</span></td>
+                    <td>0.15 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>400 mcg of each</strong></td>
+                    <td class="td-result"><span class="draw-pill">20 units</span></td>
+                    <td>0.20 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>500 mcg of each</strong></td>
+                    <td class="td-result"><span class="draw-pill">25 units</span></td>
+                    <td>0.25 mL</td>
+                  </tr>
+                  <tr>
+                    <td><strong>600 mcg of each</strong></td>
+                    <td class="td-result"><span class="draw-pill">30 units</span></td>
+                    <td>0.30 mL</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <p class="table-caption" style="margin-top: 0.85rem; font-weight: 600; color: var(--text-muted); line-height: 1.55;">
+            All rows above are mathematical conversion examples for 5 mg + 5 mg vials on a U-100 syringe, not dose recommendations. Single-peptide examples in higher strengths appear on our <a href="tesamorelin-dosage-chart.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">Tesamorelin chart</a>.
+          </p>
+        </section>
+
+        <!-- Section 2: How the Chart Works -->
+        <section class="card content-section" id="how-chart-works" aria-labelledby="section-2-title">
+          <div class="section-header">
+            <div class="step-indicator">Section 2</div>
+            <h2 id="section-2-title" class="section-title">How the Chart Works</h2>
+            <p class="section-desc">Three arithmetic steps convert one peptide's milligram label into U-100 syringe units.</p>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-number">1</span>
+              <div class="step-card-title">Convert One 5 mg Share</div>
+              <div class="step-card-desc">Multiply one peptide's 5 mg weight by 1,000 to get 5,000 mcg in the vial.</div>
+            </div>
+            <div class="step-card">
+              <span class="step-number">2</span>
+              <div class="step-card-title">Divide by Total Units</div>
+              <div class="step-card-desc">Divide 5,000 mcg by 200 units (2 mL) or 250 units (2.5 mL) to find mcg per unit.</div>
+            </div>
+            <div class="step-card">
+              <span class="step-number">3</span>
+              <div class="step-card-title">Divide the Example</div>
+              <div class="step-card-desc">Divide the target mcg of each peptide by its mcg per unit to read the units.</div>
+            </div>
+          </div>
+
+          <div style="margin-top: 1rem; font-size: 0.92rem; color: var(--text-muted); line-height: 1.65;">
+            <p>
+              Standard U-100 syringes divide each 1 mL of liquid into 100 unit marks, so mixing a 5 mg + 5 mg vial with 2 mL creates 200 units of solution and mixing with 2.5 mL creates 250 units. Full unit definitions and milliliter scale rules are covered step by step in our <a href="peptide-units-explained.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">peptide units guide</a>.
+            </p>
+          </div>
+
+          <div class="formula-tagline">
+            mcg per unit (each) = 5,000 mcg ÷ (BAC water mL × 100) &nbsp;|&nbsp; Units = target mcg of each ÷ mcg per unit
+          </div>
+        </section>
+
+        <!-- Section 3: Why Each Peptide Is Calculated on Its Own -->
+        <section class="card content-section" id="individual-calculation" aria-labelledby="section-3-title">
+          <div class="section-header">
+            <div class="step-indicator">Section 3</div>
+            <h2 id="section-3-title" class="section-title">Why Each Peptide Is Calculated on Its Own</h2>
+            <p class="section-desc">A 5 mg + 5 mg blend holds two independent 5 mg amounts dissolved in the same water.</p>
+          </div>
+
+          <div style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.65; display: flex; flex-direction: column; gap: 0.85rem;">
+            <p>
+              A 5 mg + 5 mg blend vial holds 5 mg of CJC-1295 and 5 mg of Ipamorelin in the same water volume. Because both peptides dissolve evenly, each syringe unit carries an equal share from CJC-1295's 5 mg portion and Ipamorelin's 5 mg portion.
+            </p>
+            <p>
+              Entering the combined 10 mg weight into a formula would double the apparent strength by mistake and cut every unit answer in half. Keeping each peptide separate at 5,000 mcg guarantees that 4 units in a 2 mL mix carry 100 mcg of CJC-1295 alongside 100 mcg of Ipamorelin in this CJC-1295 Ipamorelin dosage chart.
+            </p>
+          </div>
+        </section>
+
+        <!-- Section 4: How the Water Amount Changes the Units -->
+        <section class="card content-section" id="water-volume-effect" aria-labelledby="section-4-title">
+          <div class="section-header">
+            <div class="step-indicator">Section 4</div>
+            <h2 id="section-4-title" class="section-title">How the Water Amount Changes the Units</h2>
+            <p class="section-desc">Comparing a 2 mL mix against a 2.5 mL mix for the same vial.</p>
+          </div>
+
+          <div style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.65; display: flex; flex-direction: column; gap: 0.85rem;">
+            <p>
+              Adding 2.5 mL of BAC water instead of 2 mL dilutes the same 5 mg + 5 mg powder across 25% more liquid, shifting concentration from 25 mcg to 20 mcg per unit of each peptide. A 100 mcg example shifts from 4 units to 5 units, while total peptide weight stays unchanged.
+            </p>
+            <p>
+              Larger vials follow identical dilution math at higher milligram strengths, where more water raises unit counts and less water lowers them. Compare 5 mL dilution examples on our <a href="ghk-cu-dosage-chart.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">GHK-Cu dosage chart</a>.
+            </p>
+          </div>
+        </section>
+
+        <!-- Section 5: How Many Draws in a Vial -->
+        <section class="card content-section" id="draws-per-vial" aria-labelledby="section-5-title">
+          <div class="section-header">
+            <div class="step-indicator">Section 5</div>
+            <h2 id="section-5-title" class="section-title">How Many Draws in a Vial</h2>
+            <p class="section-desc">Vial draw counts depend only on 5,000 mcg divided by one example amount.</p>
+          </div>
+
+          <div style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.65; display: flex; flex-direction: column; gap: 0.85rem;">
+            <p>
+              Counting total draws in a 5 mg + 5 mg blend vial divides 5,000 mcg of either peptide by the example microgram amount per draw. Because adding 2 mL or 2.5 mL leaves peptide weight fixed, draw count stays identical across both water mixes: 50 draws at 100 mcg of each, 25 at 200 mcg, or 10 at 500 mcg.
+            </p>
+          </div>
+        </section>
+
+        <!-- Section 6: Storage Reminder -->
+        <section class="card content-section" id="storage-reminder" aria-labelledby="section-6-title">
+          <div class="section-header">
+            <div class="step-indicator">Section 6</div>
+            <h2 id="section-6-title" class="section-title">Storage Reminder: 28 to 30 Days in the Fridge</h2>
+            <p class="section-desc">Refrigeration and discard-date tracking after reconstitution.</p>
+          </div>
+
+          <div style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.65; display: flex; flex-direction: column; gap: 0.85rem;">
+            <p>
+              Reconstituted blend vials belong in the main section of a refrigerator between 2 and 8 degrees Celsius and must never be frozen or stored near direct light or heat. Write the mixing date on the vial label and discard unused liquid after 28 to 30 days, always following manufacturer storage instructions first, as detailed in our <a href="peptide-storage-guide.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">peptide storage guide</a>.
+            </p>
+          </div>
+        </section>
+
+        <!-- Section 7: FAQ -->
+        <section class="card content-section" id="faq" aria-labelledby="faq-title">
+          <div class="section-header">
+            <div class="step-indicator">Common Questions</div>
+            <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+            <p class="section-desc">Short answers about blend math, water amounts, and U-100 syringe conversions.</p>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-summary">
+                <span class="faq-question-text">Why do I calculate on 5 mg instead of 10 mg for a 5 mg + 5 mg vial?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>A 5 mg + 5 mg blend vial holds 5 mg of CJC-1295 and 5 mg of Ipamorelin, not 10 mg of a single compound. Calculating with 5,000 mcg tells you how much of each peptide sits in every syringe unit, whereas using 10,000 mcg would halve every unit answer by mistake.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question-text">Why does 2.5 mL of BAC water give cleaner whole-number units than 2 mL?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>Mixing 5,000 mcg with 2.5 mL produces 250 syringe units, making each U-100 unit carry 20 mcg of each peptide, so 100 mcg equals 5 units and 200 mcg equals 10 units. Mixing with 2 mL yields 25 mcg per unit, giving multiples of 4 units instead.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question-text">How do 20 units deliver 500 mcg of each peptide in a 2 mL mix?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>In a 2 mL mix, each unit carries 25 mcg of CJC-1295 and 25 mcg of Ipamorelin dissolved together. Multiplying 20 units by 25 mcg gives 500 mcg of CJC-1295 and 500 mcg of Ipamorelin inside that 0.20 mL draw.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span class="faq-question-text">How long does a mixed 5 mg + 5 mg vial last in the fridge?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+              </summary>
+              <div class="faq-answer">
+                <p>Store the mixed vial in the refrigerator between 2 and 8 degrees Celsius and discard any remaining solution 28 to 30 days after mixing. Always check the product label first and review our <a href="peptide-storage-guide.html" style="color: var(--primary); font-weight: 700; text-decoration: underline;">peptide storage guide</a> for complete handling guidance.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <!-- Keep Learning Navigation Section -->
+        <nav class="card content-section" aria-label="Keep Learning" style="text-align: center; padding: 1.25rem 1rem;">
+          <p style="font-size: 0.94rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.25rem;">Keep learning</p>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.75rem;">Explore related charts and reconstitution math guides:</p>
+          <div class="links-bar">
+            <a href="cjc-1295-ipamorelin.html" class="draw-pill">Blend Calculator</a>
+            <a href="tesamorelin-dosage-chart.html" class="draw-pill">Tesamorelin Dosage Chart</a>
+            <a href="ghk-cu-dosage-chart.html" class="draw-pill">GHK-Cu Dosage Chart</a>
+            <a href="peptide-units-explained.html" class="draw-pill">Peptide Units Explained</a>
+            <a href="peptide-storage-guide.html" class="draw-pill">Peptide Storage Guide</a>
+          </div>
+        </nav>
+
+        <!-- Full Bottom Medical Safety Disclaimer -->
+        <aside class="disclaimer-banner" role="note" aria-label="Full Medical Disclaimer" style="margin-bottom: 2rem;">
+          <div class="disclaimer-icon">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/>
+              <line x1="12" y1="9" x2="12" y2="13"/>
+              <line x1="12" y1="17" x2="12.01" y2="17"/>
+            </svg>
+          </div>
+          <div class="disclaimer-text">
+            <strong>Educational &amp; Research Math Only:</strong> This chart is a mathematical conversion reference. It does not recommend dosages, prescribe protocols, describe injection techniques, or provide medical advice. All numbers and example amounts are strictly illustrative mathematical conversions. Always follow instructions from your licensed healthcare provider, prescriber, or manufacturer vial labeling.
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-panel">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <a href="index.html" class="footer-brand-name"><img src="images/logo.png" alt="MyPeptideMath logo" class="footer-brand-logo" width="40" height="40"><span>MyPeptide<span class="brand-accent">Math</span></span></a>
+            <p class="footer-tagline">Free peptide reconstitution calculators and educational math guides.</p>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col-title">Calculators</h3>
+            <ul class="footer-col-list">
+              <li><a href="bpc-157.html">BPC-157</a></li>
+              <li><a href="tb-500.html">TB-500</a></li>
+              <li><a href="semaglutide.html">Semaglutide</a></li>
+              <li><a href="tirzepatide.html">Tirzepatide</a></li>
+              <li><a href="retatrutide.html">Retatrutide</a></li>
+              <li><a href="cjc-1295-ipamorelin.html">CJC-1295 + Ipamorelin</a></li>
+              <li><a href="ghk-cu.html">GHK-Cu</a></li>
+              <li><a href="tesamorelin.html">Tesamorelin</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col-title">Guides</h3>
+            <ul class="footer-col-list">
+              <li><a href="how-to-reconstitute-peptides.html">How to Reconstitute Peptides</a></li>
+              <li><a href="bacteriostatic-water.html">Bacteriostatic Water</a></li>
+              <li><a href="peptide-units-explained.html">Peptide Units Explained</a></li>
+              <li><a href="bpc-157-dosage-chart.html">BPC-157 Dosage Chart</a></li>
+              <li><a href="tb-500-dosage-chart.html">TB-500 Dosage Chart</a></li>
+              <li><a href="retatrutide-dosage-chart.html">Retatrutide Dosage Chart</a></li>
+              <li><a href="ghk-cu-dosage-chart.html">GHK-Cu Dosage Chart</a></li>
+              <li><a href="tesamorelin-dosage-chart.html">Tesamorelin Dosage Chart</a></li>
+              <li><a href="cjc-1295-ipamorelin-dosage-chart.html">CJC-1295 + Ipamorelin Dosage Chart</a></li>
+              <li><a href="tirzepatide-dosage-chart.html">Tirzepatide Dosage Chart</a></li>
+              <li><a href="semaglutide-dosage-chart.html">Semaglutide Dosage Chart</a></li>
+              <li><a href="peptide-storage-guide.html">Peptide Storage Guide</a></li>
+              <li><a href="how-to-read-an-insulin-syringe.html">How to Read an Insulin Syringe</a></li>
+              <li><a href="how-much-bac-water.html">How Much BAC Water Should You Add</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-col-title">Company</h3>
+            <ul class="footer-col-list">
+              <li><a href="about.html">About</a></li>
+              <li><a href="disclaimer.html">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-legal">For educational &amp; research purposes only. Not intended to diagnose, treat, cure, or prevent any medical condition.</p>
+        <div class="footer-bottom">
+          <p class="footer-copy">© 2026 MyPeptideMath</p>
+          <a href="#" class="footer-whatsapp" aria-label="WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="nav.js?v=6"></script>
+</body>
+</html>

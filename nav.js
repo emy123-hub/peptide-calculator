@@ -105,6 +105,12 @@
       keywords: 'tesamorelin dosage chart syringe units'
     },
     {
+      url: 'cjc-1295-ipamorelin-dosage-chart.html',
+      title: 'CJC-1295 + Ipamorelin Dosage Chart',
+      label: 'Chart',
+      keywords: 'cjc-1295 ipamorelin dosage chart syringe units'
+    },
+    {
       url: 'tirzepatide-dosage-chart.html',
       title: 'Tirzepatide Dosage Chart: Units per Dose for Every Vial Size',
       label: 'Chart',

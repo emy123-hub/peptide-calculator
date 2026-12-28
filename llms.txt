@@ -10,6 +10,7 @@ MyPeptideMath provides free peptide reconstitution math calculators and educatio
 - [BPC-157 Dosage Calculator](https://mypeptidemath.com/bpc-157.html): Reconstitution unit and draw-volume math calculator for BPC-157 vials.
 - [BPC-157 Dosage Chart](https://mypeptidemath.com/bpc-157-dosage-chart.html): 12 U-100 syringe unit conversion examples for 5 mg and 10 mg vials.
 - [CJC-1295 + Ipamorelin Dosage Calculator](https://mypeptidemath.com/cjc-1295-ipamorelin.html): Combined-vial reconstitution unit and volume math calculator.
+- [CJC-1295 + Ipamorelin Dosage Chart](https://mypeptidemath.com/cjc-1295-ipamorelin-dosage-chart.html): U-100 syringe unit conversions for 5 mg + 5 mg blend vials with 2 mL and 2.5 mL BAC water.
 - [Disclaimer](https://mypeptidemath.com/disclaimer.html): Full educational and math-only safety disclaimer.
 - [GHK-Cu Dosage Calculator](https://mypeptidemath.com/ghk-cu.html): Reconstitution unit and volume math calculator for 50 mg and 100 mg GHK-Cu vials.
 - [GHK-Cu Dosage Chart](https://mypeptidemath.com/ghk-cu-dosage-chart.html): 12 U-100 syringe unit conversion examples for 50 mg and 100 mg vials.
