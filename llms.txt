@@ -17,6 +17,7 @@ MyPeptideMath provides free peptide reconstitution math calculators and educatio
 - [How Much BAC Water Should You Add?](https://mypeptidemath.com/how-much-bac-water.html): Math guide showing how water volume changes concentration and syringe units.
 - [How to Read an Insulin Syringe](https://mypeptidemath.com/how-to-read-an-insulin-syringe.html): Scale-reading math guide for U-100, U-50, and U-40 insulin syringes.
 - [How to Reconstitute Peptides](https://mypeptidemath.com/how-to-reconstitute-peptides.html): Step-by-step beginner guide to peptide reconstitution formulas and examples.
+- [MOTS-c Dosage Calculator](https://mypeptidemath.com/mots-c-dosage-calculator.html): Reconstitution unit and draw-volume math calculator for 10 mg and 20 mg MOTS-c vials.
 - [Peptide Storage Guide](https://mypeptidemath.com/peptide-storage-guide.html): Educational storage temperatures, 28 to 30 day shelf life, and discard guidance.
 - [Peptide Units Explained](https://mypeptidemath.com/peptide-units-explained.html): Conversion math guide for mg, mcg, mL, and syringe units.
 - [Retatrutide Dosage Calculator](https://mypeptidemath.com/retatrutide.html): Reconstitution unit and draw-volume math calculator for Retatrutide vials.

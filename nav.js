@@ -57,6 +57,12 @@
       keywords: 'tesamorelin dosage calculator 2 mg 5 mg 10 mg units draw reconstitution'
     },
     {
+      url: 'mots-c-dosage-calculator.html',
+      title: 'MOTS-c Dosage Calculator',
+      label: 'Calculator',
+      keywords: 'mots-c dosage calculator syringe units'
+    },
+    {
       url: 'how-to-reconstitute-peptides.html',
       title: 'How to Reconstitute Peptides: A Step-by-Step Beginner\'s Guide',
       label: 'Guide',
