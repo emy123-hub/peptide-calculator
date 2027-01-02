@@ -63,6 +63,12 @@
       keywords: 'mots-c dosage calculator syringe units'
     },
     {
+      url: 'pt-141-dosage-calculator.html',
+      title: 'PT-141 Dosage Calculator',
+      label: 'Calculator',
+      keywords: 'pt-141 dosage calculator syringe units'
+    },
+    {
       url: 'how-to-reconstitute-peptides.html',
       title: 'How to Reconstitute Peptides: A Step-by-Step Beginner\'s Guide',
       label: 'Guide',
